@@ -1,7 +1,7 @@
 {
-  "name": "11-TEA",
-  "description": "11ty, TailwindCSS 3, AlpineJS 3 starter",
-  "author": "Will Vincent <will@willvincent.com> (https://willvincent.com)",
+  "name": "SchrecklingerSteinarbeiten",
+  "description": "HTML/CSS/JS Templates für Schrecklinger Steinarbeiten. (Eleventy, Tailwind 3, AlpineJS 3)",
+  "author": "Frank Müller <kontalt@muellermuellermueller.de>",
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
