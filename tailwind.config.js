@@ -1,0 +1,35 @@
+module.exports = {
+  content: ["./dist/**/*.html", "./src/**/*.{md,html,njk}"],
+  theme: {
+    fontSize: {
+      rg: "1.1875rem", // 19
+      md: "1.3125rem", // 21
+      lg: "1.75rem", // 28
+      xl: "2.25rem", // 36
+    },
+    colors: {
+      transparent: "transparent",
+      current: "currentColor",
+      white: "#ffffff",
+      // neutral: "#DAD8D3",
+      neutral: "#e1e1e1",
+      "neutral-dark": "#404040",
+    },
+    letterSpacing: {
+      wide: "0.02em",
+    },
+    extend: {
+      fontFamily: { sans: ["Work Sans", "sans-serif"] },
+      width: {
+        logo: "10rem", // 160
+        "logo-medium": "13.75rem", // 220
+        "logo-large": "19.8125rem", // 317
+      },
+      brightness: {
+        25: ".25",
+        175: "1.75",
+      },
+    },
+  },
+  plugins: [require("@tailwindcss/forms"), require("@tailwindcss/typography")],
+};

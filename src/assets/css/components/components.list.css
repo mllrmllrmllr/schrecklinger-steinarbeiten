@@ -1,0 +1,26 @@
+/*  ------------------------------
+    components: list
+    ------------------------------ */
+
+.c-list {
+  --dot-size: 0.4em;
+
+  li {
+    align-items: start;
+    display: grid;
+    gap: 1em;
+    grid-template-columns: 0 1fr;
+    line-height: theme("lineHeight.tight");
+    margin-bottom: 0.75em;
+    text-transform: uppercase;
+
+    &::before {
+      background-color: theme("colors.neutral-dark");
+      content: "";
+      display: block;
+      height: var(--dot-size);
+      margin-top: 0.375em;
+      width: var(--dot-size);
+    }
+  }
+}

@@ -1,0 +1,72 @@
+const yaml = require("js-yaml");
+const htmlmin = require("html-minifier");
+const { format } = require("date-fns");
+const sortByDisplayOrder = require("./src/utils/sort-by-display-order.js");
+
+module.exports = (eleventyConfig) => {
+  // Disable automatic use of your .gitignore
+  eleventyConfig.setUseGitIgnore(false);
+  // Merge data instead of overriding
+  eleventyConfig.setDataDeepMerge(true);
+
+  // Support .yaml Extension in _data
+  eleventyConfig.addDataExtension("yaml", (contents) => yaml.load(contents));
+
+  // Minify HTML
+  eleventyConfig.addTransform("htmlmin", function (content, outputPath) {
+    if (!outputPath.endsWith(".html")) return content;
+
+    return htmlmin.minify(content, {
+      useShortDoctype: true,
+      removeComments: true,
+      collapseWhitespace: true,
+    });
+  });
+
+  // Collections
+  // -----------------------------------------------------
+
+  // Collection returns projects, sorted by display order
+  eleventyConfig.addCollection("projects", (collection) => {
+    return sortByDisplayOrder(collection.getFilteredByGlob("./src/projekte/**/*.md"));
+  });
+
+  // Shortcodes
+  // -----------------------------------------------------
+
+  eleventyConfig.addShortcode("version", function () {
+    return String(Date.now());
+  });
+
+  // Filters
+  // -----------------------------------------------------
+  eleventyConfig.addFilter("datefmt", (contentDate) => {
+    return format(contentDate, "LLL do, yyyy");
+  });
+
+  // Plugins
+  // -----------------------------------------------------
+  // eleventyConfig.addPlugin(readingTime);
+
+  // Passthroughs
+  // -----------------------------------------------------
+  eleventyConfig.addPassthroughCopy({ "./src/assets/img": "./img" });
+
+  eleventyConfig.addPassthroughCopy("./src/projekte/**/*.jpg");
+
+  eleventyConfig.addPassthroughCopy("src/assets/js");
+
+  eleventyConfig.addPassthroughCopy({
+    "./src/assets/webfonts/work-sans-v16-latin": "./webfonts/work-sans-v16-latin",
+  });
+
+  return {
+    htmlTemplateEngine: "njk",
+    dir: {
+      input: "src",
+      output: "dist",
+      // includes: "_includes",
+      //   layouts: "_layouts",
+    },
+  };
+};

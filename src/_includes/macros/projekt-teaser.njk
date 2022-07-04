@@ -1,0 +1,5 @@
+{% macro projectTeaser(title, link, cat) %}    
+  <h3>{{ title }}</h3>        
+  <img class="brightness-50 hover:brightness-100" src="{{ link }}/teaser.jpg "/>  
+  <a href="{{ link }}">{{ link }}</a>
+{% endmacro %}

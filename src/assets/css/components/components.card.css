@@ -1,0 +1,54 @@
+/*  ------------------------------
+    components: card
+    ------------------------------ */
+
+@layer components {
+  .c-card {
+    aspect-ratio: 1;
+    background-color: theme("colors.neutral");
+    display: grid;
+    grid-template-rows: auto 1fr;
+  }
+
+  .c-card__title {
+    align-self: flex-end;
+    background-color: theme("colors.neutral-dark");
+    color: theme("colors.white");
+    display: inline-block;
+    font-size: theme("fontSize.md");
+    font-weight: 500;
+    grid-column: 1;
+    grid-row: 1;
+    letter-spacing: theme("letterSpacing.wide");
+    justify-self: left;
+    padding: theme("spacing.4") theme("spacing.8");
+    text-transform: uppercase;
+    transform: translateY(50%);
+    word-break: break-all;
+    z-index: 10;
+
+    @screen xl {
+      font-size: theme("fontSize.lg");
+    }
+  }
+
+  .c-card__content {
+    color: theme("colors.neutral-dark");
+    font-weight: 700;
+    grid-column: 1;
+    grid-row: 2 / 3;
+    padding: theme("spacing.12") theme("spacing.8") theme("spacing.8") theme("spacing.8");
+
+    @screen xl {
+      padding-top: theme("spacing.16");
+    }
+  }
+
+  .c-card__image {
+    aspect-ratio: 2 / 1;
+    grid-column: 1;
+    grid-row: 1;
+    object-fit: cover;
+    width: 100%;
+  }
+}

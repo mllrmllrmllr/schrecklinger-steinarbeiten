@@ -1,0 +1,7 @@
+{% extends "layouts/base.njk" %}
+<article>  
+  {{ title }}
+  {% block content %}
+  {{ content | safe }} 
+  {% endblock %}
+</article> 

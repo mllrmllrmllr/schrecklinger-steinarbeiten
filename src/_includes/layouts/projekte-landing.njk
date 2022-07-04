@@ -1,0 +1,15 @@
+{% extends "layouts/base.njk" %}
+{% from 'macros/projekt-teaser.njk' import projectTeaser %}
+<article>  
+  {% block content %}
+  <div class="md:flex md:gap-8">
+    <h2 class="text-lg ">{{ title }}</h2>
+    <div>{{ content | safe }}</div>
+  </div>
+  <section>
+    {% for item in collections.projects %}
+     {{ projectTeaser(item.data.title, item.url, item.data.cat) }}      
+    {% endfor %}
+  </section>
+  {% endblock %}
+</article> 
