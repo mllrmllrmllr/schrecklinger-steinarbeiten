@@ -9,9 +9,9 @@
   <section>
     <div>{% filterMenu collections.projects %}</div>     
     {% for item in collections.projects %}
-      {{ "CAT:" | log }}
-      {{ item.data.title | log }}
-      {{ item.data.cat | log }}
+      {# {{ "CAT:" | log }} #}
+      {# {{ item.data.title | log }} #}
+      {# {{ item.data.cat | log }} #}
       {% for c in item.data.cat %}
         {{ c | log }}
       {% endfor %}

@@ -1,4 +1,4 @@
-const yaml = require('js-yaml');
+// const yaml = require('js-yaml');
 const htmlmin = require('html-minifier');
 const { format } = require('date-fns');
 const sortByDisplayOrder = require('./src/utils/sort-by-display-order.js');
@@ -11,7 +11,7 @@ module.exports = (eleventyConfig) => {
   eleventyConfig.setDataDeepMerge(true);
 
   // Support .yaml Extension in _data
-  eleventyConfig.addDataExtension('yaml', (contents) => yaml.load(contents));
+  // eleventyConfig.addDataExtension('yaml', (contents) => yaml.load(contents));
 
   // Minify HTML
   eleventyConfig.addTransform('htmlmin', function (content, outputPath) {
@@ -73,8 +73,6 @@ module.exports = (eleventyConfig) => {
     dir: {
       input: 'src',
       output: 'dist',
-      // includes: "_includes",
-      //   layouts: "_layouts",
     },
   };
 };
