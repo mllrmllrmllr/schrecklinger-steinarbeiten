@@ -1,7 +1,8 @@
-const yaml = require("js-yaml");
-const htmlmin = require("html-minifier");
-const { format } = require("date-fns");
-const sortByDisplayOrder = require("./src/utils/sort-by-display-order.js");
+const yaml = require('js-yaml');
+const htmlmin = require('html-minifier');
+const { format } = require('date-fns');
+const sortByDisplayOrder = require('./src/utils/sort-by-display-order.js');
+const createFilterMenu = require('./src/utils/create-filter-menu.js');
 
 module.exports = (eleventyConfig) => {
   // Disable automatic use of your .gitignore
@@ -10,11 +11,11 @@ module.exports = (eleventyConfig) => {
   eleventyConfig.setDataDeepMerge(true);
 
   // Support .yaml Extension in _data
-  eleventyConfig.addDataExtension("yaml", (contents) => yaml.load(contents));
+  eleventyConfig.addDataExtension('yaml', (contents) => yaml.load(contents));
 
   // Minify HTML
-  eleventyConfig.addTransform("htmlmin", function (content, outputPath) {
-    if (!outputPath.endsWith(".html")) return content;
+  eleventyConfig.addTransform('htmlmin', function (content, outputPath) {
+    if (!outputPath.endsWith('.html')) return content;
 
     return htmlmin.minify(content, {
       useShortDoctype: true,
@@ -27,21 +28,27 @@ module.exports = (eleventyConfig) => {
   // -----------------------------------------------------
 
   // Collection returns projects, sorted by display order
-  eleventyConfig.addCollection("projects", (collection) => {
-    return sortByDisplayOrder(collection.getFilteredByGlob("./src/projekte/**/*.md"));
+  eleventyConfig.addCollection('projects', (collection) => {
+    return sortByDisplayOrder(
+      collection.getFilteredByGlob('./src/projekte/**/*.md'),
+    );
   });
 
   // Shortcodes
   // -----------------------------------------------------
 
-  eleventyConfig.addShortcode("version", function () {
+  eleventyConfig.addShortcode('filterMenu', function (collection) {
+    return createFilterMenu(collection);
+  });
+
+  eleventyConfig.addShortcode('version', function () {
     return String(Date.now());
   });
 
   // Filters
   // -----------------------------------------------------
-  eleventyConfig.addFilter("datefmt", (contentDate) => {
-    return format(contentDate, "LLL do, yyyy");
+  eleventyConfig.addFilter('datefmt', (contentDate) => {
+    return format(contentDate, 'LLL do, yyyy');
   });
 
   // Plugins
@@ -50,21 +57,22 @@ module.exports = (eleventyConfig) => {
 
   // Passthroughs
   // -----------------------------------------------------
-  eleventyConfig.addPassthroughCopy({ "./src/assets/img": "./img" });
+  eleventyConfig.addPassthroughCopy({ './src/assets/img': './img' });
 
-  eleventyConfig.addPassthroughCopy("./src/projekte/**/*.jpg");
+  eleventyConfig.addPassthroughCopy('./src/projekte/**/*.jpg');
 
-  eleventyConfig.addPassthroughCopy("src/assets/js");
+  eleventyConfig.addPassthroughCopy('src/assets/js');
 
   eleventyConfig.addPassthroughCopy({
-    "./src/assets/webfonts/work-sans-v16-latin": "./webfonts/work-sans-v16-latin",
+    './src/assets/webfonts/work-sans-v16-latin':
+      './webfonts/work-sans-v16-latin',
   });
 
   return {
-    htmlTemplateEngine: "njk",
+    htmlTemplateEngine: 'njk',
     dir: {
-      input: "src",
-      output: "dist",
+      input: 'src',
+      output: 'dist',
       // includes: "_includes",
       //   layouts: "_layouts",
     },

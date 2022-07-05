@@ -1,17 +1,26 @@
 {% extends "layouts/base.njk" %}
 {% from 'macros/projekt-teaser.njk' import projectTeaser %}
 <article>  
-  {% block content %}
+  {% block content %} 
   <div class="md:flex md:gap-8">
     <h2 class="text-lg ">{{ title }}</h2>
     <div>{{ content | safe }}</div>
   </div>
   <section>
-    <div class="grid grid-cols-3 sm:grid-cols-6 gap-4">
+    <div>{% filterMenu collections.projects %}</div>     
+    {% for item in collections.projects %}
+      {{ "CAT:" | log }}
+      {{ item.data.title | log }}
+      {{ item.data.cat | log }}
+      {% for c in item.data.cat %}
+        {{ c | log }}
+      {% endfor %}
+    {% endfor %}
+    <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-4">
     {% for item in collections.projects %}
      {{ projectTeaser(item.data.title, item.url, item.data.cat) }}      
     {% endfor %}
-    </div>    
+    </div>   
   </section>
   {% endblock %}
 </article> 
