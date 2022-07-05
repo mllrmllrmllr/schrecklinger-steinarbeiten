@@ -1,7 +1,16 @@
 {% extends "layouts/base.njk" %}
-<article>  
   {% block content %}
-  <h1 class="text-lg">{{ title }}</h1>
-  {{ content | safe }} 
-  {% endblock %}
-</article> 
+  <article>  
+    <div class="grid md:grid-cols-4 lg:grid-cols-6 md:gap-8">
+      <h1 class="md:col-start-1 md:col-span-2 lg:col-span-2 break-word uppercase text-xl leading-none mb-8 md:mb-0">{{ title | safe }}</h1>
+      <div class="md:col-start-3 md:col-span-2 lg:col-span-4">
+        {{ content | safe }} 
+      </div>
+    </div>
+    <div class="mt-16">        
+      {% projectGallery gallery, page.url %}   
+    </div>
+  </article>   
+  <script src="/assets/js/vendor/baguetteBox/baguetteBox.min.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+{% endblock %}    

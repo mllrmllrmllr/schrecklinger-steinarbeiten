@@ -3,5 +3,6 @@
     ------------------------------ */
 
 @import "./components.card";
+@import "./components.lightbox";
 @import "./components.list";
 @import "./components.reel";

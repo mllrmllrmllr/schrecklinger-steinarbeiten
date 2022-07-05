@@ -5,17 +5,18 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/css/style.css?v={% version %}" />
+    <link rel="stylesheet" href="/css/vendor/baguetteBox/baguetteBox.min.css" />
     {# <script src="/js/alpine.js?v={% version %}"></script> #}
-    <title>{{ title }}</title>
+    <title>{{ title | safe }}</title>
   </head>
 
-  <body class="p-0 m-0 flex flex-col min-h-screen w-screen">    
+  <body class="text-base p-0 m-0 flex flex-col min-h-screen w-screen">    
       
       {% include "partials/header.njk" %}
       
       {% block hero %}{% endblock %}
 
-      <main tabindex="-1" id="main-content" class="2xl:container mx-auto mb-16 mt-16 flex-grow px-8">        
+      <main tabindex="-1" id="main-content" class="2xl:container mx-auto mb-16 md:mb-24 mt-16 md:mt-24 flex-grow px-8">        
         {% block content %}{% endblock %}
       </main>
 

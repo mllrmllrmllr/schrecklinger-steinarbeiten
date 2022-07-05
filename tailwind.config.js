@@ -2,6 +2,7 @@ module.exports = {
   content: ["./dist/**/*.html", "./src/**/*.{md,html,njk}"],
   theme: {
     fontSize: {
+      base: ["1.1875rem", { lineHeight: "1.75rem" }],
       rg: "1.1875rem", // 19
       md: "1.3125rem", // 21
       lg: "1.75rem", // 28

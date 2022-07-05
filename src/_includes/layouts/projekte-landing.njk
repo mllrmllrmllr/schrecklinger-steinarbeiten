@@ -2,13 +2,15 @@
 {% from 'macros/projekt-teaser.njk' import projectTeaser %}
 {% block content %} 
   <article>  
-    <div class="md:flex md:gap-8">
-      <h2 class="text-lg ">{{ title }}</h2>
-      <div>{{ content | safe }}</div>
+    <div class="grid md:grid-cols-4 lg:grid-cols-6 md:gap-8">
+      <h1 class="md:col-start-1 md:col-span-1 lg:col-span-2 text-lg break-all">{{ title }}</h1>
+      <div class="md:col-start-2 md:col-span-3 lg:col-span-4 lg:col-start-3">
+      {{ content | safe }}  
     </div>
-    <section> 
-      <div class="flex flex-wrap"><span class="uppercase mr-4 font-bold">Filter:</span>{% filterMenu collections.projects %}</div>         
-      <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-4">
+  </div>    
+    <section class="mt-16"> 
+      <div class="flex flex-wrap mb-8"><span class="leading-none uppercase mr-4 font-bold bg-white text-black p-2">Filter:</span>{% filterMenu collections.projects %}</div>         
+      <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-8">
       {% for item in collections.projects %}
       {{ projectTeaser(item.data.title, item.url, item.data.cat | join(" ") | lower ) }}      
       {% endfor %}
@@ -16,10 +18,17 @@
     </section>
   </article>   
   <script>
-    let buttons = document.getElementById("filter-menu").getElementsByTagName("button");
-    let teaser = document.querySelectorAll("[data-cat]");
+    
+    /*
+    Filter projects by categories.
+    Create buttons to filter projects by categories.
+    */
+
+    const buttons = document.getElementById("filter-menu").getElementsByTagName("button");
+    const teaser = document.querySelectorAll("[data-cat]");
     const activeStyles = ["bg-neutral-dark", "text-white", "p-2"]
     const defaultStyles = ["bg-white", "text-black", "p-2"]
+
     for(let i = 0; i < buttons.length; i++){
 
       buttons[i].id === "alle" ? buttons[i].classList.add(...activeStyles) : buttons[i].classList.add(...defaultStyles);
