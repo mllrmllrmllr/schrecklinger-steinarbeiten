@@ -20,13 +20,13 @@ module.exports = (collection) => {
   }
 
   filters.sort();
-  filters.unshift('alle');
+  filters.unshift("alle");
 
-  let menuMarkup = '<ul class="flex flex-wrap gap-4">';
+  let menuMarkup = '<ul id="filter-menu" class="inline-flex flex-wrap gap-x-4">';
   for (let el = 0; el < filters.length; el++) {
-    menuMarkup += `<li><button class="uppercase" id="${filters[el]}">${filters[el]}</button></li>`;
+    menuMarkup += `<li><button class="uppercase leading-none" id="${filters[el]}">${filters[el]}</button></li>`;
   }
-  menuMarkup += '</ul>';
+  menuMarkup += "</ul>";
 
   return menuMarkup;
 };

@@ -11,7 +11,7 @@ module.exports = {
       transparent: "transparent",
       current: "currentColor",
       white: "#ffffff",
-      // neutral: "#DAD8D3",
+      black: "#000000",
       neutral: "#e1e1e1",
       "neutral-dark": "#404040",
     },
