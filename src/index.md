@@ -37,7 +37,7 @@ cards:
 Denkmalpflege, Restaurierung, künstlerisches Element in Haus und Garten - Stein ist ein Material mit vielen Facetten.  
 So vielseitig sind auch unsere Leistungen:
 
-<ul class="list-disc pl-4">
+<ul class="c-list">
 <li>Analyse und Dokumentation</li>
 <li>Mauerwerksanierung- und Abdichtung</li>
 <li>Kalkmörtel und Atmungsaktive Putze</li>

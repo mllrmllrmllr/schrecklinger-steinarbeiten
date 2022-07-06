@@ -14,23 +14,5 @@ document.addEventListener("DOMContentLoaded", function () {
     captions: true,
     noScrollbars: false,
     animation: "fadeIn",
-    // overlayBackgroundColor: "#4c4c4b",
-
-    // add disabled attributes on buttons for first/last image
-
-    onChange: (currentIndex, imagesCount) => {
-      let isLast = currentIndex == imagesCount - 1 ? true : false;
-      let isFirst = currentIndex == 0 ? true : false;
-      let nextEle = document.getElementById("next-button");
-      let prevEle = document.getElementById("previous-button");
-      nextEle.removeAttribute("disabled");
-      prevEle.removeAttribute("disabled");
-      if (isLast) {
-        nextEle.setAttribute("disabled", "");
-      }
-      if (isFirst) {
-        prevEle.setAttribute("disabled", "");
-      }
-    },
   });
 });

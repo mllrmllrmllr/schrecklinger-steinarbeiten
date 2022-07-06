@@ -1,0 +1,18 @@
+/*  ------------------------------
+    components: slider
+    ------------------------------ */
+
+.c-slider {
+  .swiper-pagination-bullet {
+    background-color: theme("colors.neutral-dark");
+    height: 0.75rem;
+    opacity: 0.5;
+    width: 0.75rem;
+  }
+  .swiper-pagination-bullet-active {
+    opacity: 1;
+  }
+}
+
+/* .c-slider.c-slider--hero {
+} */

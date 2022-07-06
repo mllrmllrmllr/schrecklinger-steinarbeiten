@@ -1,8 +1,14 @@
-/* tailwind */
+/*  ------------------------------
+    tailwind 
+    ------------------------------ */
 
 @import "tailwindcss/base";
 @import "tailwindcss/components";
 @import "tailwindcss/utilities";
+
+/*  ------------------------------
+    custom
+    ------------------------------ */
 
 /* base */
 
@@ -16,24 +22,8 @@
 
 @import "./components";
 
-@layer components {
-  .masonry {
-    column-gap: theme("spacing.8");
-    column-count: 1;
+/* lightbox */
 
-    > * + * {
-      @apply mt-8;
-    }
-  }
-  .masonry-2 {
-    column-gap: theme("spacing.8");
-    column-count: 2;
-  }
-  .masonry-3 {
-    column-gap: theme("spacing.8");
-    column-count: 3;
-  }
-  .break-inside {
-    break-inside: avoid;
-  }
-}
+/* #baguetteBox-overlay {
+  background-color: rgba(0, 0, 0.85) !important;
+} */

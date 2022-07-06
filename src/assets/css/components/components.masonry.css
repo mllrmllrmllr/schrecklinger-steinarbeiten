@@ -1,0 +1,25 @@
+/*  ------------------------------
+    components: masonry
+    ------------------------------ */
+
+@layer components {
+  .masonry {
+    column-gap: theme("spacing.8");
+    column-count: 1;
+
+    > * + * {
+      @apply mt-8;
+    }
+  }
+  .masonry-2 {
+    column-gap: theme("spacing.8");
+    column-count: 2;
+  }
+  .masonry-3 {
+    column-gap: theme("spacing.8");
+    column-count: 3;
+  }
+  .break-inside {
+    break-inside: avoid;
+  }
+}

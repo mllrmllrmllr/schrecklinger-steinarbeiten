@@ -19,9 +19,7 @@
 
       @apply tracking-wide;
 
-      @screen lg {
-        @apply text-md;
-      }
+      @apply lg:text-md;
 
       a {
         @apply px-3;

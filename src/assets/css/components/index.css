@@ -5,5 +5,7 @@
 @import "./components.card";
 @import "./components.lightbox";
 @import "./components.list";
+@import "./components.masonry";
 @import "./components.navigation";
 @import "./components.reel";
+@import "./components.slider";
