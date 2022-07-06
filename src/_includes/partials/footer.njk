@@ -1,9 +1,9 @@
 <footer class="bg-neutral-dark text-white">
-  <div class="mx-auto items-start p-8 md:flex md:flex-wrap md:pt-16 2xl:container">
-    <a class="mb-8 block" href="/">{% include "partials/logo-schrecklinger-light.svg" %}</a>
-    <div class="items-start md:flex md:flex-wrap md:gap-16">
+  <div class="mx-auto items-start  p-4 md:p-8 md:flex md:flex-wrap md:pt-16 2xl:container">
+    <a class="mb-16 block" href="/">{% include "partials/logo-schrecklinger-light.svg" %}</a>
+    <div id="kontakt" class="items-start md:flex md:flex-wrap md:gap-16">
       <div class="md:mb-8 flex-1">
-        <h3 class="mb-8 text-lg">Wir beraten Sie gerne!</h3>
+        <h3 class="mb-8 text-lg">Ich berate Sie gerne!</h3>
         <div class="mb-8">
           <p>
             Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor
@@ -26,12 +26,11 @@
         </dl>
       </div>
       <div class="md:w-full md:flex-shrink-0">
-        <nav>
-          <ul class="mb-0 flex md:mt-0 ">
-            <li class="mr-8"><a href="/impressum">Impressum</a></li>
+          <ul class="mb-0 flex md:mt-0 gap-8">
+            <li><a href="/impressum">Impressum</a></li>
             <li><a href="/datenschutz">Datenschutz</a></li>
+            <li>Copyright {{ helpers.currentYear() }}</li> 
           </ul>
-        </nav>
       </div>
     </div>
   </div>

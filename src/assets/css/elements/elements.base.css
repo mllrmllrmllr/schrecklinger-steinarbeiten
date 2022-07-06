@@ -38,7 +38,24 @@
         url("../webfonts/work-sans-v16-latin/work-sans-v16-latin-700.svg#WorkSans") format("svg"); /* Legacy iOS */
   }
 
-  /* elemets margins */
+  html {
+    /* responsive font size */
+
+    font-size: 0.85rem;
+
+    @screen md {
+      font-size: 1rem;
+    }
+
+    /* scrolling */
+
+    scroll-behavior: smooth;
+    @media (prefers-reduced-motion: reduce) {
+      scroll-behavior: auto;
+    }
+  }
+
+  /* elements margin-bottom */
 
   blockquote,
   dl,

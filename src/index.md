@@ -34,33 +34,20 @@ cards:
     }
 ---
 
-# H1
+Denkmalpflege, Restaurierung, künstlerisches Element in Haus und Garten - Stein ist ein Material mit vielen Facetten.  
+So vielseitig sind auch unsere Leistungen:
 
-## H2
+<ul class="list-disc pl-4">
+<li>Analyse und Dokumentation</li>
+<li>Mauerwerksanierung- und Abdichtung</li>
+<li>Kalkmörtel und Atmungsaktive Putze</li>
+<li>Schaffung von Oxidationsfreiheit</li>
+<li>Fassaden</li>
+<li>Treppen</li>
+<li>Staubfreies Arbeiten</li>
+<li>Austausch alter Fugen in Bad und Küche</li>
+</ul>
 
-### H3
+Feuchtigkeit im Mauerwerk, Risse in der Terasse, witterungsbedingte Schäden, abgenutztes Material. Oft ist nicht alles verloren.
 
-#### H4
-
-##### H5
-
-###### H6
-
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, [Das ist ein Link](https://duckduckgo.com). At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr.
-
-At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
-
-<button class="c-button">Custom Button Conponent</button>
-
-  <div>
-    <span class="text-change">Good design</span><br/>
-    <span class="change">is<br/>as little design<br/>as possible</span><br/>
-    <span x-data="{message:'🤖 Hello World 🤓'}" x-text="message"></span>
-  </div>
-  <h3>Dropdown</h3>
-  <div x-data="{ open: false }">
-    <button @click="open = true">Öffne Dropdown</button>
-    <ul x-show="open" @click.away="open = false">
-        Dropdown Inhalt
-    </ul>
-</div>
+<a class="underline" href="#contact">Sprechen sie mich an</a>. Ich berate Sie gerne.

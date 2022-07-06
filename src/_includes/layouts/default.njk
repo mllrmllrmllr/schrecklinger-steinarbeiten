@@ -1,7 +1,7 @@
 {% extends "layouts/base.njk" %}
 <article>  
-  {{ title }}
   {% block content %}
+  <h1 class="uppercase text-lg">{{ title }}</h1>
   {{ content | safe }} 
   {% endblock %}
 </article> 

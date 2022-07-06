@@ -1,0 +1,40 @@
+/*  ------------------------------
+    components: navigation 
+    ------------------------------ */
+
+@layer components {
+  .c-navigation {
+    @screen md {
+      align-items: center;
+      display: flex;
+    }
+
+    > ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: theme(spacing.4);
+      font-weight: medium;
+      margin-bottom: 0;
+      text-transform: uppercase;
+
+      @apply tracking-wide;
+
+      @screen lg {
+        @apply text-md;
+      }
+
+      a {
+        @apply px-3;
+        @apply py-1;
+        @apply md:px-4;
+        @apply md:py-2;
+      }
+
+      a[aria-current="page"],
+      a[data-state="active"] {
+        @apply bg-neutral-dark;
+        @apply text-white;
+      }
+    }
+  }
+}

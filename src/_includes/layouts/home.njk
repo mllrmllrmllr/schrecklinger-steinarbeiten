@@ -10,19 +10,7 @@
       <h1 class="uppercase text-xl font-medium leading-none">Ihr Steinmetz <br>und Bildhauer</h1>
     </div>
     <div id="grid-item-about">      
-      <p>Denkmalpflege, Restaurierung, künstlerisches Element in Haus und Garten - Stein ist ein Material mit vielen Facetten.<br/>So vielseitig sind auch unsere Leistungen: </p>
-      <ul>
-        <li>Analyse und Dokumentation</li>
-        <li>Mauerwerksanierung- und Abdichtung</li>
-        <li>Kalkmörtel und Atmungsaktive Putze</li>
-        <li>Schaffung von Oxidationsfreiheit</li>
-        <li>Fassaden</li>
-        <li>Treppen</li>
-        <li>Staubfreies Arbeiten</li>
-        <li>Austausch alter Fugen in Bad und Küche</li>
-      </ul>
-      <p>Feuchtigkeit im Mauerwerk, Risse in der Terasse, witterungsbedingte Schäden, abgenutztes Material. Oft ist nicht alles verloren.</p>
-      <p>Sprechen sie mich an. Ich berate Sie gerne.</p>
+      {{ content | safe }}
     </div>
     <div id="grid-item-services-heading">    
       <h2 class="uppercase text-xl font-medium leading-none">Leistungen</h2>
@@ -35,7 +23,7 @@
       <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quas nostrum sit tempora, deleniti magnam natus, tempore ducimus quod ab praesentium beatae eius autem error saepe magni modi dicta eligendi earum?</p>
     </div>
   </div>
-  <div class="mt-16 -mr-8 xl:mr-0 -ml-8 xl:ml-0 -mb-16 xl:mb-0"> 
+  <div class="mt-16 -mr-8 xl:mr-0 -ml-8 xl:ml-0 -mb-24 xl:mb-0"> 
     {% include "partials/projects-slider.njk" %}  
   </div>
 </article>

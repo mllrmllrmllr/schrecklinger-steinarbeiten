@@ -1,12 +1,16 @@
 <header class="bg-neutral">
-  <div class="2xl:container mx-auto md:flex md:justify-between gap-8 p-8">
-    <a class="block mb-6 md:mb-0 w-logo md:w-logo-medium lg:w-logo-large" href="/">{% include "partials/logo-schrecklinger.svg" %}</a>    
-    <nav role="navigation" aria-label="Main" class="md:flex md:items-center">
-      <ul class="flex flex-wrap lg:text-md font-medium uppercase tracking-wide">
-        <li class="mr-2 lg:mr-4 p-2 md:p-4 bg-neutral-dark text-white"><a href="/">Startseite</a></li>
-        <li class="mr-2 lg:mr-4 p-2 md:p-4"><a href="/projekte">Projekte</a></li>
-        <li class="p-2 md:p-4"><a href="#kontakt">Kontakt</a></li>
+  <div class="2xl:container w-full mx-auto md:flex md:flex-wrap md:justify-between gap-8 p-4 md:p-8">    
+    <a class="block mb-4 md:mb-0 w-logo md:w-logo-medium lg:w-logo-large [&>*]:w-full" href="/">{% include "partials/logo-schrecklinger.svg" %}</a>    
+
+
+    <nav role="navigation" aria-label="main navigation" class="c-navigation">
+      <ul>
+        {% for item in navigation.items %}
+        <li>
+          <a href="{{ item.url }}" {{ helpers.getLinkActiveState(item.url,page.url) | safe }}>{{ item.text }}</a>        
+        </li>
+        {% endfor %}
       </ul>
     </nav>
   </div>
-</header>    
+</header>     

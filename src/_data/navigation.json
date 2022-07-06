@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "text": "Startseite",
+      "url": "/"
+    },
+    {
+      "text": "Projekte",
+      "url": "/projekte/"
+    },
+    {
+      "text": "Kontakt",
+      "url": "#kontakt"
+    }
+  ]
+}
