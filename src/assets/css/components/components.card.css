@@ -4,10 +4,13 @@
 
 @layer components {
   .c-card {
-    aspect-ratio: 1;
     background-color: theme("colors.neutral");
     display: grid;
     grid-template-rows: auto 1fr;
+
+    .c-list {
+      margin-bottom: 0;
+    }
   }
 
   .c-card__title {
@@ -21,6 +24,7 @@
     grid-row: 1;
     letter-spacing: theme("letterSpacing.wide");
     justify-self: left;
+    margin-bottom: 0;
     padding: theme("spacing.4") theme("spacing.8");
     text-transform: uppercase;
     transform: translateY(50%);
@@ -34,10 +38,11 @@
 
   .c-card__content {
     color: theme("colors.neutral-dark");
-    font-weight: 700;
+    font-weight: 600;
     grid-column: 1;
     grid-row: 2 / 3;
-    padding: theme("spacing.12") theme("spacing.8") theme("spacing.8") theme("spacing.8");
+    padding: theme("spacing.12") theme("spacing.6") theme("spacing.6") theme("spacing.6");
+    /* padding: theme("spacing.12") theme("spacing.8") theme("spacing.8") theme("spacing.8"); */
 
     @screen xl {
       padding-top: theme("spacing.16");

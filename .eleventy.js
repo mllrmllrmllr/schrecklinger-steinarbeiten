@@ -69,7 +69,7 @@ module.exports = (eleventyConfig) => {
   eleventyConfig.addPassthroughCopy({ "src/assets/css/vendor": "./css/vendor" });
 
   eleventyConfig.addPassthroughCopy({
-    "./src/assets/webfonts/work-sans-v16-latin": "./webfonts/work-sans-v16-latin",
+    "./src/assets/webfonts": "./webfonts",
   });
 
   return {

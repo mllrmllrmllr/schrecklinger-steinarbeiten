@@ -2,7 +2,9 @@ module.exports = {
   content: ["./dist/**/*.html", "./src/**/*.{md,html,njk}"],
   theme: {
     fontSize: {
-      base: ["1.1875rem", { lineHeight: "1.75rem" }],
+      // base: ["1.125rem", { lineHeight: "1.5" }],
+      // rg: "1.125rem", // 19
+      base: ["1.1875rem", { lineHeight: "1.5" }],
       rg: "1.1875rem", // 19
       md: "1.3125rem", // 21
       lg: "1.75rem", // 28
@@ -20,6 +22,9 @@ module.exports = {
       wide: "0.02em",
     },
     extend: {
+      fontWeight: {
+        normal: "500",
+      },
       fontFamily: { sans: ["Work Sans", "sans-serif"] },
       width: {
         logo: "10rem", // 160

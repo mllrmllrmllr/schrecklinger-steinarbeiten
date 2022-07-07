@@ -8,11 +8,13 @@
   li {
     align-items: start;
     display: grid;
-    gap: 1em;
-    grid-template-columns: 0 1fr;
+    grid-template-columns: 1em 1fr;
     line-height: theme("lineHeight.tight");
-    margin-bottom: 0.75em;
     text-transform: uppercase;
+
+    + li {
+      margin-top: 0.5em;
+    }
 
     &::before {
       background-color: theme("colors.neutral-dark");

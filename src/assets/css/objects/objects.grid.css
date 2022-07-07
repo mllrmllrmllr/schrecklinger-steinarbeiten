@@ -49,9 +49,9 @@
         "contact c5 c6";
       grid-template-columns: 1fr 1fr 1fr;
 
-      > .c-card {
+      /* > .c-card {
         aspect-ratio: 1;
-      }
+      } */
     }
   }
 }
