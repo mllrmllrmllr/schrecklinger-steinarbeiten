@@ -14,5 +14,6 @@ document.addEventListener("DOMContentLoaded", function () {
     captions: true,
     noScrollbars: false,
     animation: "fadeIn",
+    overlayBackgroundColor: "rgba(64, 64, 64, 1)",
   });
 });

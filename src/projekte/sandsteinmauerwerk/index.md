@@ -1,21 +1,15 @@
 ---
 title: Sandstein&shy;mauerwerk
-displayOrder: 4
+displayOrder: 1
 cat:
-  - "bildhauerarbeit"
+  - "Restauration"
+  - "Instandhaltung"
 gallery:
-  - img: sandsteinmauerwerk-1.jpg
-    caption: "One Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-3.jpg
-    caption: "Three Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-4.jpg
-    caption: "Four Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-6.jpg
-    caption: "Six Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-7.jpg
-    caption: "Six Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-7.jpg
-    caption: "Six Lorem ipsum dolor"
+  - img: 20210921_161510.jpg
+  - img: 20210908_101046.jpg
+  - img: 20210825_182418.jpg
+  - img: 20210909_123701.jpg
+  - img: 20210920_153700.jpg
 ---
 
-Wandgestaltung Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, [Das ist ein Link](https://duckduckgo.com). At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr.
+Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besonders gefärderter Areale.

@@ -26,6 +26,8 @@
         @apply py-1;
         @apply md:px-4;
         @apply md:py-2;
+
+        text-decoration: none;
       }
 
       a[aria-current="page"],

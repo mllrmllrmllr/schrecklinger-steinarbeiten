@@ -7,9 +7,9 @@
         {{ content | safe }} 
       </div>
     </div>
-    <div class="mt-16">        
-      <ul class="columns-2 md:columns-3">
-      {% projectGallery gallery, page.url %}   
+    <div class="mt-16">              
+      <ul data-lightbox='true' class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        {% projectGallery gallery, page.url %}   
       </ul>
     </div>
   </article>   
