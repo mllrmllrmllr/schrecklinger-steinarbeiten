@@ -4,32 +4,32 @@ layout: layouts/home.njk
 cards:
   - {
       title: "Treppen",
-      img: "img/cards/card-img-1.jpg",
+      img: "/assets/img/cards/card-img-1.jpg",
       list: '<ul class="c-list"><li>Terrazzo</li><li>Sandstein</li><li>Basalt</li><li>Granit</li><li>Kalkstein</li><li>Zement</li></ul>',
     }
   - {
       title: "Restauration",
-      img: "img/cards/card-img-2.jpg",
+      img: "/assets/img/cards/card-img-2.jpg",
       list: '<ul class="c-list"><li>Abgüsse</li><li>Kopieren von architektonischen Bauteilen</li><li>Antragungen</li><li>Vignetten</li></ul>',
     }
   - {
       title: "Fassaden",
-      img: "img/cards/card-img-3.jpg",
+      img: "/assets/img/cards/card-img-3.jpg",
       list: '<ul class="c-list"><li>Vernähung von Rissen</li><li>Reparaturen an Zement (Promptzement)</li><li>Kalkmörtel (Historisch)</li><li>Atmungsaktive Putze auf Kalkbasis</li></ul>',
     }
   - {
       title: "Bildhauerarbeit",
-      img: "img/cards/card-img-4.jpg",
+      img: "/assets/img/cards/card-img-4.jpg",
       list: '<ul class="c-list"><li>Kopieren von klassichen Motiven</li><li>Reliefs</li><li>Antragearbeiten in Mörtel</li></ul>',
     }
   - {
       title: "Analyse",
-      img: "img/cards/card-img-5.jpg",
+      img: "/assets/img/cards/card-img-5.jpg",
       list: '<ul class="c-list"><li>Feuchtegehalte</li><li>Feuchteverteilung</li><li>Trockenlegung</li><li>Schädigungsvorgänge beobachten</li></ul>',
     }
   - {
       title: "Instandhaltung",
-      img: "img/cards/card-img-6.jpg",
+      img: "/assets/img/cards/card-img-6.jpg",
       list: '<ul class="c-list"><li>Imprägnierung</li><li>Vertraglich festgelegte Wartung</li></ul>',
     }
 ---
