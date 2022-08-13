@@ -1,0 +1,52 @@
+/*  ------------------------------
+    components: reel
+    ------------------------------ */
+
+.c-reel {
+  --reel-scrollbar-background-color: theme("colors.neutral-dark");
+  --reel-scrollbar-color: theme("colors.white");
+  --reel-gap: theme("spacing.4");
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+  gap: var(--reel-gap);
+  max-width: 100%;
+
+  /* scrollbars*/
+
+  scrollbar-color: var(--reel-scrollbar-color) var(--reel-scrollbar-background-color);
+}
+
+.c-reel > * {
+  flex: 0 0 auto;
+  max-width: none; /* prevent imgaes from squeezing */
+}
+
+.c-reel::-webkit-scrollbar {
+  height: get-size("xs");
+}
+
+.c-reel::-webkit-scrollbar-thumb {
+  background-image: linear-gradient(
+    var(--reel-scrollbar-background-color),
+    var(--reel-scrollbar-background-color) calc(theme("fontSize.lg") / 4),
+    var(--reel-scrollbar-color) 0,
+    var(--reel-scrollbar-color) calc(theme("fontSize.lg") / 4 * 3),
+    var(--reel-scrollbar-background-color) 0
+  );
+  border-left: 0.25rem solid var(--reel-scrollbar-background-color);
+  border-right: 0.25rem solid var(--reel-scrollbar-background-color);
+}
+
+.c-reel::-webkit-scrollbar-thumb,
+/* reel-l::-webkit-scrollbar-track { */
+.c-reel::-webkit-scrollbar-track {
+  background-color: var(--reel-scrollbar-background-color);
+}
+
+.c-reel::-webkit-scrollbar-thumb,
+.c-reel::-webkit-scrollbar-track {
+  background-color: var(--reel-scrollbar-background-color);
+}

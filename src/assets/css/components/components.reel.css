@@ -6,17 +6,15 @@
   --reel-scrollbar-background-color: theme("colors.neutral-dark");
   --reel-scrollbar-color: theme("colors.white");
   --reel-gap: theme("spacing.4");
-  /* --reel-scrollbar-background-color: #{get-color("primary")};
-  --reel-scrollbar-color: #{get-color("text")};
-  --reel-gap: #{get-size("sm")}; */
 
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
-  overflow-x: auto;
+  overflow-x: scroll;
   gap: var(--reel-gap);
+  max-width: 100%;
 
-  /* scrollbars */
+  /* scrollbars*/
 
   scrollbar-color: var(--reel-scrollbar-color) var(--reel-scrollbar-background-color);
 }
@@ -43,7 +41,8 @@
 }
 
 .c-reel::-webkit-scrollbar-thumb,
-reel-l::-webkit-scrollbar-track {
+/* reel-l::-webkit-scrollbar-track { */
+.c-reel::-webkit-scrollbar-track {
   background-color: var(--reel-scrollbar-background-color);
 }
 

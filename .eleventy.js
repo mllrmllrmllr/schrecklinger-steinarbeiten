@@ -1,4 +1,3 @@
-// const yaml = require('js-yaml');
 const htmlmin = require("html-minifier");
 const { format } = require("date-fns");
 const sortByDisplayOrder = require("./src/utils/sort-by-display-order.js");
@@ -10,9 +9,6 @@ module.exports = (eleventyConfig) => {
   eleventyConfig.setUseGitIgnore(false);
   // Merge data instead of overriding
   eleventyConfig.setDataDeepMerge(true);
-
-  // Support .yaml Extension in _data
-  // eleventyConfig.addDataExtension('yaml', (contents) => yaml.load(contents));
 
   // Minify HTML
   eleventyConfig.addTransform("htmlmin", function (content, outputPath) {
@@ -60,17 +56,26 @@ module.exports = (eleventyConfig) => {
 
   // Passthroughs
   // -----------------------------------------------------
-  eleventyConfig.addPassthroughCopy({ "./src/assets/img": "./img" });
+  eleventyConfig.addPassthroughCopy("./src/assets/img");
 
   eleventyConfig.addPassthroughCopy("./src/projekte/**/*.jpg");
 
-  eleventyConfig.addPassthroughCopy({ "src/assets/js": "./js" });
+  eleventyConfig.addPassthroughCopy("src/assets/js");
 
-  eleventyConfig.addPassthroughCopy({ "src/assets/css/vendor": "./css/vendor" });
+  eleventyConfig.addPassthroughCopy("src/assets/css/vendor");
 
-  eleventyConfig.addPassthroughCopy({
-    "./src/assets/webfonts": "./webfonts",
-  });
+  eleventyConfig.addPassthroughCopy("./src/assets/webfonts");
+  // eleventyConfig.addPassthroughCopy({ "./src/assets/img": "./img" });
+
+  // eleventyConfig.addPassthroughCopy("./src/projekte/**/*.jpg");
+
+  // eleventyConfig.addPassthroughCopy({ "src/assets/js": "./js" });
+
+  // eleventyConfig.addPassthroughCopy({ "src/assets/css/vendor": "./css/vendor" });
+
+  // eleventyConfig.addPassthroughCopy({
+  //   "./src/assets/webfonts": "./webfonts",
+  // });
 
   return {
     htmlTemplateEngine: "njk",

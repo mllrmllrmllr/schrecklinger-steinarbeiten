@@ -91,4 +91,10 @@
   ul {
     @apply mb-4;
   }
+
+  /* links */
+
+  a {
+    text-decoration: underline;
+  }
 }
