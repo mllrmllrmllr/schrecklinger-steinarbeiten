@@ -45,12 +45,10 @@ So vielseitig sind auch unsere Leistungen:
 <li>Mauerwerksanierung- und Abdichtung</li>
 <li>Kalkmoertel und Atmungsaktive Putze</li>
 <li>Schaffung von Oxidationsfreiheit</li>
-<li>Fassaden</li>
-<li>Treppen</li>
+<li>Fassaden Restauration</li>
+<li>Treppen setzen und ueberarbeiten</li>
 <li>Staubfreies Arbeiten</li>
-<li>Austausch alter Fugen in Bad und Küche</li>
+<li>Ersetzen von Fugen in Bad und Kueche</li>
 </ul>
 
-Feuchtigkeit im Mauerwerk, Risse in der Terasse, witterungsbedingte Schaeden, abgenutztes Material. Oft ist nicht alles verloren.
-
-<a class="underline" href="#kontakt">Sprechen sie mich an</a>. Ich berate Sie gerne.
+Feuchtigkeit im Mauerwerk, Risse in der Terrasse, witterungsbedingte Schaeden, abgenutztes Material. Oft ist nicht alles verloren.
