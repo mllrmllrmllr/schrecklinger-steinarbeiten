@@ -15,4 +15,4 @@ gallery:
   - img: 8_20210414_114646.jpg
 ---
 
-Ihre Treppen in einem neuen frischem Aussehen. Die meisten Treppen haben genügend Substanz um den Originalzustand herzustellen. Rissbildung und Mikrolöcher sollten verfüllt werden. Auch wird die Reinigung vereinfacht und Sie erhalten von uns Pflegetipps für eine langfristige Erhaltung.
+Ihre Treppen in einem neuen frischem Aussehen. Die meisten Treppen haben genügend Substanz um den Originalzustand herzustellen. Rissbildung und Mikroloecher sollten verfüllt werden. Auch wird die Reinigung vereinfacht und Sie erhalten von uns Pflegetipps für eine langfristige Erhaltung.

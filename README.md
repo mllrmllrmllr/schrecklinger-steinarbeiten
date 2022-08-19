@@ -28,7 +28,7 @@ Alle Inhalte für ein Projekt im Projekt Folder
 
 - Teaser für Projekte Landing: `teaser.js` (219px \* 219px)
 - Bilder im Projekt: Breite 480px
-- Bilder in der Lightbox: liegen mit dem gleichen Namen und geeigenter Auflösung in `/lightbox`
+- Bilder in der Lightbox: liegen mit dem gleichen Namen und geeigenter Aufloesung in `/lightbox`
 
 ### Angaben für Projekt
 
@@ -60,6 +60,6 @@ gallery:
     caption: "Six Lorem ipsum dolor"
 ---
 
-Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besonders gefärderter Areale.
+Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besonders gefaerderter Areale.
 
 ```

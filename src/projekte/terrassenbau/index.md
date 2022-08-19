@@ -11,4 +11,4 @@ gallery:
 ---
 
 Gerne beraten wir Sie bei Ihrem Vorhaben.  
-Bei diesem Projekt war eine Terassenvergrösserung und Neubelegung gewünscht. Aufbau und Verbindung zur alten Terasse und Abschluss mit einer formschönen Aluminiumleiste.
+Bei diesem Projekt war eine Terassenvergroesserung und Neubelegung gewünscht. Aufbau und Verbindung zur alten Terasse und Abschluss mit einer formschoenen Aluminiumleiste.

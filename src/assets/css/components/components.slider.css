@@ -2,17 +2,61 @@
     components: slider
     ------------------------------ */
 
-.c-slider {
-  .swiper-pagination-bullet {
-    background-color: theme("colors.neutral-dark");
-    height: 0.75rem;
-    opacity: 0.5;
-    width: 0.75rem;
-  }
-  .swiper-pagination-bullet-active {
-    opacity: 1;
+@layer components {
+  .c-slider {
+    .swiper-pagination-bullet {
+      background-color: theme("colors.neutral-dark");
+      height: 0.75rem;
+      opacity: 0.5;
+      width: 0.75rem;
+
+      .swiper-slide {
+        position: relative;
+      }
+    }
+    /* .swiper-slide__image {
+    } */
+    .swiper-slide__text {
+      bottom: 1rem;
+      left: 1rem;
+      right: 1rem;
+      position: absolute;
+      z-index: 1;
+
+      @screen lg {
+        bottom: 4rem;
+        left: 0;
+        max-width: 50%;
+        right: auto;
+      }
+
+      > span {
+        background: rgb(64, 64, 64);
+        box-decoration-break: clone;
+        color: #fff;
+        display: inline;
+        font-size: 2rem;
+        font-weight: 700;
+        line-height: 1.2;
+        padding: 0 1rem;
+        text-transform: uppercase;
+
+        @screen sm {
+          font-size: 3rem;
+        }
+
+        @screen md {
+          font-size: 3.5rem;
+        }
+
+        @screen xl {
+          font-size: 5rem;
+          padding: 0 2rem;
+        }
+      }
+    }
+    .swiper-pagination-bullet-active {
+      opacity: 1;
+    }
   }
 }
-
-/* .c-slider.c-slider--hero {
-} */

@@ -12,4 +12,4 @@ gallery:
   - img: 20210920_153700.jpg
 ---
 
-Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besonders gefärderter Areale.
+Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besonders gefaerderter Areale.

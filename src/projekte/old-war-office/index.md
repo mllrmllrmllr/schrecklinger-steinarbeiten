@@ -25,11 +25,11 @@ gallery:
 Old War Office, Stadtteil Whitehall
 
 Das geschichtsreiche ehemalige Kriegsamt wurde 2014 an das indische Konsortium Hinduja Group verkauft.
-Im Zuge einer aufwendigen Umgestaltung des Gebäudes, entstand ein 5 Sterne Hotel.
+Im Zuge einer aufwendigen Umgestaltung des Gebaeudes, entstand ein 5 Sterne Hotel.
 
 Einige der Dorischen Kapitelle (Portlandstone) im Innenbereich hatten die teilweise groben Abbauarbeiten, sowie das
-undichte Dach nicht gut überstanden und zeigten Brüche und Verfärbungen.
+undichte Dach nicht gut überstanden und zeigten Brüche und Verfaerbungen.
 
-Ältere Reparaturen wurden ebenfalls durch Vierungen ausgetauscht.
+aeltere Reparaturen wurden ebenfalls durch Vierungen ausgetauscht.
 
-Um die Verfärbungen aufzuloesen wurden sie mit einem Mix aus Keim Restauro Lasuren überarbeitet.
+Um die Verfaerbungen aufzuloesen wurden sie mit einem Mix aus Keim Restauro Lasuren überarbeitet.

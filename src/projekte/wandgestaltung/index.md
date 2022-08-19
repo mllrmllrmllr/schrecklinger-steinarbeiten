@@ -10,4 +10,4 @@ gallery:
   - img: 3_20220725-140011_Gallery.jpg
 ---
 
-Gerne bieten wir Ihnen individuelle Gestaltungsmöglichkeiten für Innen- und Aussenraum an. Hierbei entwickeln wir einen Entwurf, der Ihren Bedürfnissen entspricht.
+Gerne bieten wir Ihnen individuelle Gestaltungsmoeglichkeiten für Innen- und Aussenraum an. Hierbei entwickeln wir einen Entwurf, der Ihren Bedürfnissen entspricht.
