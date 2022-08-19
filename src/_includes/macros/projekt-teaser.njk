@@ -1,6 +1,7 @@
 {% macro projectTeaser(title, link, cat) %}       
   <a data-cat="{{ cat | string}}" class="inline-block relative group" href="{{ link }}">    
-    <h3 class="lg:invisible group-hover:visible leading-tight uppercase text-neutral-dark bg-white p-2 text-center absolute z-10 top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] break-word mb-0">{{ title | safe }}</h3>        
+    <h3 class="inline lg:invisible group-hover:visible leading-tight text-xs uppercase text-neutral-dark bg-white p-2 text-left absolute z-10 bottom-[0%] left-[0%]  right-auto break-word mb-0">{{ title | safe }}</h3>        
+    {# <h3 class="lg:invisible group-hover:visible leading-tight uppercase text-neutral-dark bg-white p-2 text-center absolute z-10 top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] break-word mb-0">{{ title | safe }}</h3>         #}
     <img class="max-w-none w-full brightness-100 group-hover:brightness-100" src="{{ link }}/teaser.jpg "/>  
     {# <img class="max-w-none w-full brightness-65 group-hover:brightness-100" src="{{ link }}/teaser.jpg "/>   #}
   </a>
