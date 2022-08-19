@@ -2,24 +2,25 @@
     components: masonry
     ------------------------------ */
 
-@layer components {
-  .masonry {
-    column-gap: theme("spacing.8");
-    column-count: 1;
+/* used for masonry js */
 
-    > * + * {
-      @apply mt-8;
+@layer components {
+  :root {
+    --masonry-gutter: 0.5rem;
+  }
+
+  .c-masonry__item {
+    margin-bottom: var(--masonry-gutter);
+    padding: var(--masonry-gutter);
+    width: calc((99% - var(--masonry-gutter)) / 2);
+
+    @screen lg {
+      width: calc((99% - (2 * var(--masonry-gutter))) / 3);
     }
   }
-  .masonry-2 {
-    column-gap: theme("spacing.8");
-    column-count: 2;
-  }
-  .masonry-3 {
-    column-gap: theme("spacing.8");
-    column-count: 3;
-  }
-  .break-inside {
-    break-inside: avoid;
+  .c-masonry__gutter-sizer {
+    height: var(--masonry-gutter);
+    opacity: 0;
+    width: var(--masonry-gutter);
   }
 }

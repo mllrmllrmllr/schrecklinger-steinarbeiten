@@ -30,6 +30,12 @@ Alle Inhalte für ein Projekt im Projekt Folder
 - Bilder im Projekt: Breite 480px
 - Bilder in der Lightbox: liegen mit dem gleichen Namen und geeigenter Auflösung in `/lightbox`
 
+### Angaben für Projekt
+
+- Lightbox: width: 1600px
+- Listing: width: 480px
+- Teaser: 438px x 438px
+
 ### Vorlage für Projekt
 
 ```

@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
-    "dev:css": "npx tailwindcss --postcss -i src/assets/css/style.css -o dist/css/style.css -w",
+    "dev:css": "npx tailwindcss --postcss -i src/assets/css/style.css -o dist/assets/css/style.css -w",
     "dev:11ty": "eleventy --serve",
     "dev": "node_modules/.bin/run-p dev:*",
     "build:css": "NODE_ENV=production npx tailwindcss --postcss -i src/assets/css/style.css -o dist/assets/css/style.css -m",

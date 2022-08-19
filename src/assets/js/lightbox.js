@@ -3,7 +3,6 @@
 // ----------------------------------------
 
 document.addEventListener("DOMContentLoaded", function () {
-  console.log("DOMContentLoaded");
   // create lightbox for <a> children of container with data-lightbox="true" attribute
 
   // use [data-lightbox^="true-"] as selector:
