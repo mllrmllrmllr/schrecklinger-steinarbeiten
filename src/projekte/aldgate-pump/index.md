@@ -1,5 +1,5 @@
 ---
-title: Aldgate Punp
+title: Aldgate Pump
 displayOrder: 1
 cat:
   - "Restauration"
