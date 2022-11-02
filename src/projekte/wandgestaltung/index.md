@@ -2,7 +2,7 @@
 title: Wandgestaltung
 displayOrder: 1
 cat:
-  - "Wand"
+  - "Gestaltung"
   - "Bildhauerei"
 gallery:
   - img: 1_20201030_141204.jpg

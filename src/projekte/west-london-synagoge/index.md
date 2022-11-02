@@ -3,7 +3,6 @@ title: West London Synagoge
 displayOrder: 1
 cat:
   - "Restauration"
-  - "Bildhauerei"
 gallery:
   - img: 1.JPG
   - img: 2.JPG
@@ -11,4 +10,4 @@ gallery:
   - img: 4.JPG
 ---
 
-Sensible Antragereparaturen am BIMA (Altarbereich). Schonende Reinigung der Kerzenrusspatina.
+Sensible Antragereparaturen an der Bima (Altarbereich). Schonende Reinigung der Kerzenrußpatina.

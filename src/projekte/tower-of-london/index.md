@@ -2,7 +2,7 @@
 title: Tower of London
 displayOrder: 1
 cat:
-  - "Terrasse"
+  - "Gestaltung"
 gallery:
   - img: 1.jpg
   - img: 2.jpg
@@ -11,6 +11,4 @@ gallery:
 ---
 
 Eingang zum Bloody Tower: Vergroesserung des Durchmessers zweier Baumumrandungen
-und anschliessende Befuellung mit einem
-Kiesel - Kunstharzgemisch.  
-Austausch und reparatur gebrochener Trittplatten.
+und anschliessende Befuellung mit einem Kiesel - Kunstharzgemisch. Austausch und reparatur gebrochener Trittplatten.

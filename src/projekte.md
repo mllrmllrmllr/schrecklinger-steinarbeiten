@@ -3,5 +3,4 @@ title: Projekte
 layout: layouts/projekte-landing.njk
 ---
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
-At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet!
+Viele Projekte auf dieser Webseite zeigen Beispiele von denkmalgeschützten Objekten und Fassaden in London, wo ich 15 Jahre lebte und arbeitete. Die interessante Geschichte, sowie der Blick hinter die Kulissen verschiedener Institutionen erweckte ein deutliches Bewusstsein, jeden Aspekt meiner Arbeit abzudecken.

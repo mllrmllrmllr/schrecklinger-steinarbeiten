@@ -3,8 +3,6 @@ title: Kalksteintreppe
 displayOrder: 1
 cat:
   - "Treppe"
-  - "Restauration"
-  - "Instandhaltung"
 gallery:
   - img: 1.jpg
   - img: 2.jpg

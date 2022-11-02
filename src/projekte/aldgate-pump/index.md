@@ -15,5 +15,5 @@ gallery:
 ---
 
 Historische Wasserpumpe im Herzen von London.
-Unter anderem wurden 50 Vierungen angebracht. Ausserdem wurde die Pumpe stabilisiert,
-da sie Aufgrund der dauerhaften Vibrationen der Tube (U bahn)drohte zu kollabieren.
+Unter anderem wurden 50 Vierungen angebracht. Außerdem wurde die Pumpe stabilisiert,
+da sie aufgrund der dauerhaften Vibrationen der Tube (U-Bahn) drohte zu kollabieren.

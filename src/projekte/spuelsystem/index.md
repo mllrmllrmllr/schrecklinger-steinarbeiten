@@ -2,7 +2,7 @@
 title: Modernisierung des Spülsystems
 displayOrder: 3
 cat:
-  - "Instandhaltung"
+  - "Fliesen"
 gallery:
   - img: 20201221_105540.jpg
   - img: 20201221_140017.jpg

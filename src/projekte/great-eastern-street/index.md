@@ -1,8 +1,8 @@
 ---
-title: Great Easter Street
+title: Great Eastern Street
 displayOrder: 1
 cat:
-  - "Terrasse"
+  - "Restauration"
 gallery:
   - img: 1.jpg
   - img: 2.jpg
@@ -13,5 +13,5 @@ gallery:
   - img: 7.jpg
 ---
 
-Nachdem ein Mittelklassewagen in das Eingangsportal raste mussten Teile der Boegen und Granitsaeulen auseinandergebaut und ueberarbeitet werden.
-Fuer die Antragearbeiten wurde Jesmonite benutzt, um der originalen Materialitaet zu entsprechen Teile des Backsteinmauerwerks wurden neu aufgebaut.
+Nachdem ein Mittelklassewagen in das Eingangsportal raste, mussten Teile der Boegen und Granitsaeulen auseinandergebaut und ueberarbeitet werden.
+Fuer die Antragearbeiten wurde Jesmonite benutzt, um der originalen Materialitaet zu entsprechen. Teile des Backsteinmauerwerks wurden neu aufgebaut.

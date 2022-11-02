@@ -12,4 +12,4 @@ gallery:
   - img: 6.jpg
 ---
 
-Eine ca. vier Meter hohe Jesusskulptur, gegossen in Beton. Das Jesuskreuz hatte eine zu geringe Versteifung, was eine hohe Zugkraft auf die Beinregion ausübte. Dieser Effekt und die eindringende Feuchtigkeit, in die entstandenen Risse, foerderten die Korrosion der Armierung und führten zu Abplatzungen.
+Eine ca. vier Meter hohe Jesusskulptur, gegossen in Beton. Das Jesuskreuz hatte eine zu geringe Versteifung, was eine hohe Zugkraft auf die Beinregion ausübte. Dieser Effekt und die eindringende Feuchtigkeit in die entstandenen Risse, foerderten die Korrosion der Armierung und führten zu Abplatzungen.
