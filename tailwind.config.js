@@ -17,7 +17,7 @@ module.exports = {
       white: "#ffffff",
       black: "#000000",
       neutral: "#e1e1e1",
-      "neutral-dark": "#404040",
+      "neutral-dark": "rgb(53,53,53)",
     },
     letterSpacing: {
       wide: "0.02em",

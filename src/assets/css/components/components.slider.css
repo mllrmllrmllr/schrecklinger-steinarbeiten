@@ -31,7 +31,7 @@
       }
 
       > span {
-        background: rgb(64, 64, 64);
+        background: theme("colors.neutral-dark");
         box-decoration-break: clone;
         color: #fff;
         display: inline;
