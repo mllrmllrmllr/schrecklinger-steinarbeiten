@@ -3,4 +3,14 @@ title: Impressum
 layout: layouts/default.njk
 ---
 
-Diese Seite befindet sich im Aufbau.
+Roland Schrecklinger  
+Gutenbergstr. 12  
+66763 Dillingen  
+Deutschland  
+
+Tel.: +4917682174579  
+E-Mail: [rolaschreck@live.de](mailto:rolaschreck@live.de)
+
+Plattform der EU-Kommission zur Online-Streitbeilegung: [https://ec.europa.eu/odr](https://ec.europa.eu/odr)
+
+Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle weder verpflichtet noch bereit.
