@@ -61,6 +61,8 @@ module.exports = (eleventyConfig) => {
   eleventyConfig.addPassthroughCopy("./src/projekte/**/*.jpg");
 
   eleventyConfig.addPassthroughCopy("src/assets/js");
+  
+  eleventyConfig.addPassthroughCopy("src/assets/favicon");
 
   eleventyConfig.addPassthroughCopy("src/assets/css/vendor");
 
