@@ -9,7 +9,7 @@ Gutenbergstr. 12
 Deutschland  
 
 Tel.: +4917682174579  
-E-Mail: [rolaschreck@live.de](mailto:rolaschreck@live.de)
+E-Mail: [info@schrecklingersteinarbeiten.de](mailto:info@schrecklingersteinarbeiten.de)
 
 Plattform der EU-Kommission zur Online-Streitbeilegung: [https://ec.europa.eu/odr](https://ec.europa.eu/odr)
 
