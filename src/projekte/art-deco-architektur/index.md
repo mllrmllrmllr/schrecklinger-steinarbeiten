@@ -12,7 +12,7 @@ gallery:
   - img: 6.jpg
   - img: 7.jpg
   - img: 8.jpg
-  - img: 9.jpg
+  - img: 9.jpg 
 ---
 
-Restaurierung der Bildhauerarbeit von Eric Gill . Wiederaufbau verschiedener Elemente, sowie einer oktogonfoermigen Saeulenverkleidung mit Kapitel .
+Restaurierung der Bildhauerarbeit von Eric Gill . Wiederaufbau verschiedener Elemente, sowie einer oktogonfoermigen Saeulenverkleidung mit Kapitel.
