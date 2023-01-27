@@ -1,6 +1,6 @@
 ---
 title: Sandstein&shy;mauerwerk
-displayOrder: 1
+displayOrder: 100
 cat:
   - "Restauration"
 gallery:

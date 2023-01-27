@@ -1,6 +1,6 @@
 ---
 title: Terassenbau
-displayOrder: 1
+displayOrder: 100
 cat:
   - "Terrasse"
 gallery:

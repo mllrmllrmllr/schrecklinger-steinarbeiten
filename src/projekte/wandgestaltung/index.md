@@ -1,6 +1,6 @@
 ---
 title: Wandgestaltung
-displayOrder: 1
+displayOrder: 100
 cat:
   - "Gestaltung"
   - "Bildhauerei"

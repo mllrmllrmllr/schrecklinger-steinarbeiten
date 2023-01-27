@@ -1,6 +1,6 @@
 ---
 title: Art Deco Architektur
-displayOrder: 1
+displayOrder: 100
 cat:
   - "Restauration"
 gallery:

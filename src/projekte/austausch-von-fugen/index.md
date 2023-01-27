@@ -1,6 +1,6 @@
 ---
 title: Austausch von Fugen
-displayOrder: 1
+displayOrder: 100
 cat:
   - "Fliesen"
 gallery:

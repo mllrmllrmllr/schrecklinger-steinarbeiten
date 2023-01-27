@@ -1,6 +1,6 @@
 ---
 title: Kentish Town
-displayOrder: 1
+displayOrder: 100
 cat:
   - "Restauration"
 gallery:

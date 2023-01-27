@@ -1,6 +1,6 @@
 ---
 title: Rossetti Studios
-displayOrder: 1
+displayOrder: 100
 cat:
   - "Restauration"
 gallery:

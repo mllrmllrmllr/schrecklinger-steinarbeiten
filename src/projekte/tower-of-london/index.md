@@ -1,6 +1,6 @@
 ---
 title: Tower of London
-displayOrder: 1
+displayOrder: 100
 cat:
   - "Gestaltung"
 gallery:
