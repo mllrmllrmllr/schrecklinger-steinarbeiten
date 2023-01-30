@@ -8,31 +8,37 @@ cards:
   - {
       title: "Treppen",
       img: "/assets/img/cards/card-img-1.jpg",
+      imgalt: "Treppen", 
       list: '<ul class="c-list"><li>Terrazzo</li><li>Sandstein</li><li>Basalt</li><li>Granit</li><li>Kalkstein</li><li>Zement</li></ul>',
     }
   - {
       title: "Restauration",
       img: "/assets/img/cards/card-img-2.jpg",
+      imgalt: "Restauration",
       list: '<ul class="c-list"><li>Abgüsse</li><li>Kopieren von architektonischen Bauteilen</li><li>Antragungen</li><li>Vignetten</li></ul>',
     }
   - {
       title: "Fassaden",
       img: "/assets/img/cards/card-img-3.jpg",
+      imgalt: "Fassaden",
       list: '<ul class="c-list"><li>Vernaehung von Rissen</li><li>Reparaturen an Zement (Promptzement)</li><li>Kalkmoertel (Historisch)</li><li>Atmungsaktive Putze auf Kalkbasis</li></ul>',
     }
   - {
       title: "Bildhauerarbeit",
       img: "/assets/img/cards/card-img-4.jpg",
+      imgalt: "Bildhauerarbeit",
       list: '<ul class="c-list"><li>Kopieren von klassichen Motiven</li><li>Reliefs</li><li>Antragearbeiten in Moertel</li></ul>',
     }
   - {
       title: "Analyse",
       img: "/assets/img/cards/card-img-5.jpg",
+      imgalt: "Analyse",
       list: '<ul class="c-list"><li>Feuchtegehalte</li><li>Feuchteverteilung</li><li>Trockenlegung</li><li>Schaedigungsvorgaenge beobachten</li></ul>',
     }
   - {
       title: "Instandhaltung",
       img: "/assets/img/cards/card-img-6.jpg",
+      imgalt: "Instandhaltung",
       list: '<ul class="c-list"><li>Impraegnierung</li><li>Vertraglich festgelegte Wartung</li></ul>',
     }
 ---

@@ -16,7 +16,7 @@
       <h2 class="uppercase text-xl font-medium leading-none">Leistungen</h2>
     </div>
     {% for item in cards %}   
-        {{ teaserCard(item.title, item.img, item.list, loop.index) }}
+        {{ teaserCard(item.title, item.img,  item.imgalt, item.list, loop.index) }}
     {% endfor %}
     <div id="grid-item-contact" class="bg-neutral p-8 lg:-ml-8 xl:ml-0"> 
       <h2 class="[ uppercase text-xl font-medium leading-none ] mb-4">Kontaktieren Sie uns!</h2>
