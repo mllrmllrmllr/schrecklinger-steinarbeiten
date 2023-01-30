@@ -1,9 +1,9 @@
-{% macro teaserCard(title, path, content, index) %}    
+{% macro teaserCard(title, path, alt, content, index) %}    
   <div class="c-card" id="card-{{ index }}">
     <h3 class="c-card__title">{{ title }}</h3>    
     <div class="c-card__content">
       {{ content | safe }}
     </div>
-    <img class="c-card__image" src="{{ path }}">
+    <img class="c-card__image" src="{{ path }}" alt="{{ alt }}">
   </div>
 {% endmacro %}
