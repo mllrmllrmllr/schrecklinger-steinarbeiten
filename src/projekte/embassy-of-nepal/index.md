@@ -4,12 +4,18 @@ displayOrder: 100
 cat:
   - "Treppe"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
-  - img: 5.jpg
-  - img: 6.jpg
+  - path: 1.jpg 
+    alt: Treppe Nepalesische Botschaft 
+  - path: 2.jpg 
+    alt: Restauration Treppe Nepalesische Botschaft 
+  - path: 3.jpg 
+    alt: Restauration Treppe Nepalesische Botschaft 
+  - path: 4.jpg 
+    alt: Restauration Treppe Nepalesische Botschaft 
+  - path: 5.jpg 
+    alt: Restauration Treppe Nepalesische Botschaft 
+  - path: 6.jpg 
+    alt: Miss World Nepal auf der Treppe der nepalesischen Botschaft   
 ---
 
 Nepalesische Botschaft in London: Vorsichtiges saeubern mit einem Dampfdrucksystem.

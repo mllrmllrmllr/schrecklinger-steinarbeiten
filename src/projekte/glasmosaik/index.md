@@ -4,12 +4,18 @@ displayOrder: 100
 cat:
   - "Gestaltung"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
-  - img: 5.jpg
-  - img: 6.jpg
+  - path: 1.jpg
+    alt: Gestaltung eines Glasmosaiks 
+  - path: 2.jpg
+    alt: Gestaltung eines Glasmosaiks 
+  - path: 3.jpg
+    alt: Gestaltung eines Glasmosaiks 
+  - path: 4.jpg
+    alt: Gestaltung eines Glasmosaiks 
+  - path: 5.jpg
+    alt: Gestaltung eines Glasmosaiks 
+  - path: 6.jpg
+    alt: Gestaltung eines Glasmosaiks   
 ---
 
 Dieses Glasmosaik wurde erstellt für einen Architekten in Trier. Die Plakette dient zur Erinnerung an die ehemalige Nutzung des Gebäudes.  

@@ -4,13 +4,20 @@ displayOrder: 100
 cat:
   - "Restauration"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
-  - img: 5.jpg
-  - img: 6.jpg
-  - img: 7.jpg
+  - path: 1.jpg
+    alt: Restauratoin Great Eastern Street
+  - path: 2.jpg
+    alt: Restauratoin Great Eastern Street
+  - path: 3.jpg
+    alt: Restauratoin Great Eastern Street
+  - path: 4.jpg
+    alt: Restauratoin Great Eastern Street
+  - path: 5.jpg
+    alt: Restauratoin Great Eastern Street
+  - path: 6.jpg
+    alt: Restauratoin Great Eastern Street
+  - path: 7.jpg
+    alt: Fassadenansicht Great Eastern Street  
 ---
 
 Nachdem ein Mittelklassewagen in das Eingangsportal raste, mussten Teile der Boegen und Granitsaeulen auseinandergebaut und ueberarbeitet werden.

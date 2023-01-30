@@ -4,10 +4,14 @@ displayOrder: 100
 cat:
   - "Restauration"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
+  - path: 1.jpg
+    alt: West London Synagoge
+  - path: 2.jpg
+    alt: West London Synagoge
+  - path: 3.jpg
+    alt: West London Synagoge
+  - path: 4.jpg
+    alt: West London Synagoge  
 ---
 
 Sensible Antragereparaturen an der Bima (Altarbereich). Schonende Reinigung der Kerzenrußpatina.

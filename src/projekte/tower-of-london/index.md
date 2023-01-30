@@ -4,10 +4,14 @@ displayOrder: 100
 cat:
   - "Gestaltung"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
+  - path: 1.jpg
+    alt: Tower of London
+  - path: 2.jpg
+    alt: Tower of London
+  - path: 3.jpg
+    alt: Tower of London
+  - path: 4.jpg
+    alt: Tower of London
 ---
 
 Eingang zum Bloody Tower: Vergroesserung des Durchmessers zweier Baumumrandungen

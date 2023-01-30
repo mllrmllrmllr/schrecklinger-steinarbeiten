@@ -4,10 +4,14 @@ displayOrder: 3
 cat:
   - "Fliesen"
 gallery:
-  - img: 20201221_105540.jpg
-  - img: 20201221_140017.jpg
-  - img: 20201229_191929.jpg
-  - img: 20210209_183807.jpg
+  - path: 20201221_105540.jpg
+    alt: Modernisierung des Spülsystems
+  - path: 20201221_140017.jpg
+    alt: Modernisierung des Spülsystems
+  - path: 20201229_191929.jpg
+    alt: Modernisierung des Spülsystems
+  - path: 20210209_183807.jpg
+    alt: Modernisierung des Spülsystems  
 ---
 
 Ausbau der Originalfliesen zum Umbau des Spülsystems. Neuinstallation des Bestandes und farbliche Anpassung der Fugen.

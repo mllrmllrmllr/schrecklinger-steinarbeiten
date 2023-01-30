@@ -4,12 +4,18 @@ displayOrder: 100
 cat:
   - "Restauration"
 gallery:
-  - img: 1.jpg
-  - img: 4.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 5.jpg
-  - img: 6.jpg
+  - path: 1.jpg
+    alt: Restauration Alex Street
+  - path: 2.jpg
+    alt: Restauration Alex Street
+  - path: 3.jpg
+    alt: Restauration Alex Street
+  - path: 4.jpg
+    alt: Restauration Alex Street
+  - path: 5.jpg
+    alt: Restauration Alex Street
+  - path: 6.jpg
+    alt: Restauration Alex Street  
 ---
 
 Austausch einer existierenden Stufe mit zwei durchgehenden Stufen.

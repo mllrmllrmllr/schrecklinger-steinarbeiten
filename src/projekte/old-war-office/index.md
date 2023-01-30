@@ -4,15 +4,24 @@ displayOrder: 100
 cat:
   - "Restauration"
 gallery:
-  - img: 20200121_131144.jpg
-  - img: 20200122_112513.jpg
-  - img: 20200123_103256.jpg
-  - img: 20200123_103601.jpg
-  - img: 20200128_122850.jpg
-  - img: 20200128_122908.jpg
-  - img: 20200128_145330.jpg
-  - img: 20200212_095716.jpg
-  - img: 20200213_141418.jpg
+  - path: 20200121_131144.jpg
+    alt: Restauration Old War Office
+  - path: 20200122_112513.jpg
+    alt: Restauration Old War Office
+  - path: 20200123_103256.jpg
+    alt: Restauration Old War Office
+  - path: 20200123_103601.jpg
+    alt: Restauration Old War Office
+  - path: 20200128_122850.jpg
+    alt: Restauration Old War Office
+  - path: 20200128_122908.jpg
+    alt: Restauration Old War Office
+  - path: 20200128_145330.jpg
+    alt: Restauration Old War Office
+  - path: 20200212_095716.jpg
+    alt: Restauration Old War Office
+  - path: 20200213_141418.jpg
+    alt: Restauration Old War Office
 ---
 
 Das geschichtsreiche ehemalige Kriegsamt wurde 2014 an das indische Konsortium Hinduja Group verkauft.

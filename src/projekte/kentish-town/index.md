@@ -4,14 +4,22 @@ displayOrder: 100
 cat:
   - "Restauration"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
-  - img: 5.jpg
-  - img: 7.jpg
-  - img: 8.jpg
-  - img: 6.jpg
+  - path: 1.jpg
+    alt: Restauration Kentish Town
+  - path: 2.jpg
+    alt: Restauration Kentish Town
+  - path: 3.jpg
+    alt: Restauration Kentish Town
+  - path: 4.jpg
+    alt: Restauration Kentish Town
+  - path: 5.jpg
+    alt: Restauration Kentish Town
+  - path: 7.jpg
+    alt: Restauration Kentish Town
+  - path: 8.jpg
+    alt: Restauration Kentish Town
+  - path: 6.jpg
+    alt: Restauration Kentish Town
 ---
 
 Hier wurde die bereits modernisierte Fassade zusaetzlich gestaltet, 

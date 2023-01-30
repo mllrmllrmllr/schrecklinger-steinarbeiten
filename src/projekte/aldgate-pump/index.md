@@ -4,14 +4,22 @@ displayOrder: 100
 cat:
   - "Restauration"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
-  - img: 5.jpg
-  - img: 6.jpg
-  - img: 7.jpg
-  - img: 8.jpg
+  - path: 1.jpg
+    alt: Aldgate Pump vor der Restauration
+  - path: 2.jpg
+    alt: Historische Aufnahme der Aldgate Pump
+  - path: 3.jpg
+    alt: Historische Aufnahme der Aldgate Pump
+  - path: 4.jpg
+    alt: Restauration Aldgate Pump
+  - path: 5.jpg
+    alt: Restauration Aldgate Pump
+  - path: 6.jpg
+    alt: Restauration Aldgate Pump
+  - path: 7.jpg
+    alt: Restaurierte Aldgate Pump
+  - path: 8.jpg
+    alt: Restaurierte Aldgate Pump  
 ---
 
 Historische Wasserpumpe im Herzen von London.

@@ -4,10 +4,14 @@ displayOrder: 100
 cat:
   - "Terrasse"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
+  - path: 1.jpg
+    alt: Terrasse
+  - path: 2.jpg
+    alt: Terrasse
+  - path: 3.jpg
+    alt: Terrasse
+  - path: 4.jpg
+    alt: Terrasse  
 ---
 
 Ein schöner charakteristischer Kalkstein aus Italien in Polygonalform. 

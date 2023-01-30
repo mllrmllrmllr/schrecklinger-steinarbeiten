@@ -4,10 +4,14 @@ displayOrder: 100
 cat:
   - "Treppe"
 gallery:
-  - img: 1.jpg
-  - img: 2.jpg
-  - img: 3.jpg
-  - img: 4.jpg
+  - path: 1.jpg
+    alt: Kalksteintreppe
+  - path: 2.jpg
+    alt: Kalksteintreppe
+  - path: 3.jpg
+    alt: Kalksteintreppe
+  - path: 4.jpg
+    alt: Kalksteintreppe  
 ---
 
 Die Stufen wurden mit einem kalkloesenden Reinigungsmittel gesaeubert. Danach war die Oberflaeche bis auf 2mm Tiefe angegriffen. Es blieb nur das nachschleifen, ohne die bevorzugte Patina des Nachbarn zu beschaedigen.
