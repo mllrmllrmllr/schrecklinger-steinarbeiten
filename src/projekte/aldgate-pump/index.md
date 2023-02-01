@@ -19,9 +19,11 @@ gallery:
   - path: 7.jpg
     alt: Restaurierte Aldgate Pump
   - path: 8.jpg
-    alt: Restaurierte Aldgate Pump  
+    alt: Restaurierte Aldgate Pump   
 ---
+
+{% image "./src/projekte/aldgate-pump/img/test.jpg", "image of the aldgate pump", "(min-width: 30em) 50vw, 100vw" %}      
 
 Historische Wasserpumpe im Herzen von London.
 Unter anderem wurden 50 Vierungen angebracht. Außerdem wurde die Pumpe stabilisiert,
-da sie aufgrund der dauerhaften Vibrationen der Tube (U-Bahn) drohte zu kollabieren.
+da sie aufgrund der dauerhaften Vibrationen der Tube (U-Bahn) drohte zu kollabieren. 
