@@ -59,13 +59,8 @@ module.exports = (eleventyConfig) => {
   // -----------------------------------------------------
 
   eleventyConfig.addAsyncShortcode("asyncTest", async function (images, url) {
-  // eleventyConfig.addNunjucksAsyncShortcode("asyncTest", async function (images, url) {
     return await shortcodeTestFunc(images, url);
   });
-  
-  // eleventyConfig.addAsyncShortcode("projectImages", async function (images, url) {
-  //   return await createProjectImages(images, url);
-  // });
   
   eleventyConfig.addAsyncShortcode("projectGallery", async function (images, url) {
     return await createGallery(images, url);
