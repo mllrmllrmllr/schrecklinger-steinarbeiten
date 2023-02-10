@@ -27,8 +27,8 @@ Node Version v16.14.0
 Alle Inhalte für ein Projekt im Projekt Folder
 
 - Teaser für Projekte Landing: `teaser.js` (219px \* 219px)
-- Bilder im Projekt: Breite 480px
-- Bilder in der Lightbox: liegen mit dem gleichen Namen und geeigenter Aufloesung in `/lightbox`
+- Benötigte Bilder (außer dem Teaser) werden als responsive Images aus dem `img/` Folder generiert
+- TODO: Mindestgröße: 3200px Breite
 
 ### Angaben für Projekt
 
@@ -63,16 +63,3 @@ gallery:
 Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besonders gefaerderter Areale.
 
 ```
-
-# Image WIP
-
-* https://www.raymondcamden.com/2021/04/07/building-a-simple-image-gallery-with-eleventy
-* https://tjaddison.com/blog/2022/08/processing-images-linked-from-frontmatter-with-eleventy-img-to-use-in-meta-tags/
-* https://www.ovl.design/text/an-async-function-walks-into-a-loop/
-* https://github.com/MadeByMike/supermaya/blob/master/site/transforms/parse-transform.js
-* https://www.aleksandrhovhannisyan.com/blog/eleventy-image-plugin/
-
-**`promise.all()`**  
-
-* https://dmitripavlutin.com/promise-all/
-* https://www.javascripttutorial.net/es6/javascript-promise-all/
