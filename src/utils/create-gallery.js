@@ -46,6 +46,7 @@ module.exports = (galleryImages, url) => {
   const galleryItem = async (
     src,
     alt,
+    caption,
     className = undefined,
     widths = [400, 800, 1280],
     formats = ['webp', 'jpeg'],
@@ -85,7 +86,7 @@ module.exports = (galleryImages, url) => {
     const anchorAttrs = imageMetadata["jpeg"].map(attrs => {      
       return  `data-at-${attrs.width}="${attrs.url}"`
     }).join(" ");
-    let anchorOpen = `<a href="${largestUnoptimizedJPG}" ${anchorAttrs} >`;
+    let anchorOpen = `<a data-caption="${caption}" href="${largestUnoptimizedJPG}" ${anchorAttrs} >`;
 
     // create picture source tags
 
@@ -148,7 +149,8 @@ module.exports = (galleryImages, url) => {
 
   // use for...of statement for handling async functions 
   for (let obj of galleryImages) {
-    let caption = obj["caption"] ? `data-caption="${obj["caption"]}"` : "";      
+    let caption = obj["caption"] ? obj["caption"] : "";      
+    // let caption = obj["caption"] ? `data-caption="${obj["caption"]}"` : "";      
     // path and alt for img tag (works with old and new syntax in yaml file)
     let path = obj["path"] ? obj["path"] : obj["img"];
     let alt = obj["alt"] ? obj["alt"] : "";      
@@ -158,7 +160,7 @@ module.exports = (galleryImages, url) => {
       
     currentPath = './src' + url + 'img/' + path;
     
-    asyncImages.push(galleryItem(currentPath, alt).then(value=>{        
+    asyncImages.push(galleryItem(currentPath, alt, caption).then(value=>{        
       return value
     }))          
     // asyncImages.push(galleryItem(currentPath, alt, "(min-width: 30em) 50vw, 100vw").then(value=>{        
