@@ -40,24 +40,31 @@ Alle Inhalte für ein Projekt im Projekt Folder
 
 ```
 ---
-title: Sandstein&shy;mauerwerk
+title: Aldgate Pump
 displayOrder: 100
 cat:
   - "Restauration"
   - "Instandhaltung"
 gallery:
-  - img: sandsteinmauerwerk-1.jpg
-    caption: "One Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-3.jpg
-    caption: "Three Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-4.jpg
-    caption: "Four Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-6.jpg
-    caption: "Six Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-7.jpg
-    caption: "Six Lorem ipsum dolor"
-  - img: sandsteinmauerwerk-7.jpg
-    caption: "Six Lorem ipsum dolor"
+  - path: 1.jpg
+    alt: Aldgate Pump vor der Restauration     
+  - path: 2.jpg
+    alt: Historische Aufnahme der Aldgate Pump 
+    caption: Caption Aldgate Pump vor der Restauration 
+  - path: 3.jpg
+    alt: Historische Aufnahme der Aldgate Pump 
+    caption: Caption Aldgate Pump vor der Restauration 
+  - path: 4.jpg
+    alt: Restauration Aldgate Pump
+    caption: Caption Aldgate Pump vor der Restauration 
+  - path: 5.jpg
+    alt: Restauration Aldgate Pump
+  - path: 6.jpg
+    alt: Restauration Aldgate Pump
+  - path: 7.jpg
+    alt: Restaurierte Aldgate Pump
+  - path: 8.jpg
+    alt: Restaurierte Aldgate Pump 
 ---
 
 Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besonders gefaerderter Areale.
