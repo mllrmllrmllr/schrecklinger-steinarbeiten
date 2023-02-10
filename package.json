@@ -1,7 +1,7 @@
 {
   "name": "SchrecklingerSteinarbeiten",
-  "description": "HTML/CSS/JS Templates für Schrecklinger Steinarbeiten. (Eleventy, Tailwind 3, AlpineJS 3)",
-  "author": "Frank Müller <kontalt@muellermuellermueller.de>",
+  "description": "HTML/CSS/JS Templates für Schrecklinger Steinarbeiten. (Eleventy, Tailwind 3)",
+  "author": "Frank Müller <kontakt@muellermuellermueller.de>",
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
