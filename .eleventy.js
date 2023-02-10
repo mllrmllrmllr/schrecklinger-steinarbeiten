@@ -3,6 +3,7 @@ const { format } = require("date-fns");
 const sortByDisplayOrder = require("./src/utils/sort-by-display-order.js");
 const createFilterMenu = require("./src/utils/create-filter-menu.js");
 const createGallery = require("./src/utils/create-gallery.js");
+const shortcodeTestFunc = require("./src/utils/shortcodeTestFunc.js");
 const Image = require("@11ty/eleventy-img");
 
 async function imageShortcode(src, alt, sizes) {
@@ -57,8 +58,17 @@ module.exports = (eleventyConfig) => {
   // Shortcodes
   // -----------------------------------------------------
 
-  eleventyConfig.addShortcode("projectGallery", function (images, url) {
-    return createGallery(images, url);
+  eleventyConfig.addAsyncShortcode("asyncTest", async function (images, url) {
+  // eleventyConfig.addNunjucksAsyncShortcode("asyncTest", async function (images, url) {
+    return await shortcodeTestFunc(images, url);
+  });
+  
+  // eleventyConfig.addAsyncShortcode("projectImages", async function (images, url) {
+  //   return await createProjectImages(images, url);
+  // });
+  
+  eleventyConfig.addAsyncShortcode("projectGallery", async function (images, url) {
+    return await createGallery(images, url);
   });
 
   eleventyConfig.addShortcode("filterMenu", function (collection) {
