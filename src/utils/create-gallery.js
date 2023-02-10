@@ -110,11 +110,6 @@ module.exports = (galleryImages, url) => {
     .join('\n');
   
     // create picture image tag
-
-    // const getLargestImage = (format) => {
-    //   const images = imageMetadata[format];
-    //   return images[images.length - 1];
-    // }
   
     const largestUnoptimizedImg = getLargestImage(formats[0]);
     const imgAttributes = stringifyAttributes({
@@ -138,8 +133,6 @@ module.exports = (galleryImages, url) => {
     </picture>`;
   
     return `${anchorOpen}${picture}</a>`;
-    // return `${anchor}${picture}</a>`;
-    // return outdent`${picture}`;
   };
 
   // Iterable of Image promises used for Promise.all()
@@ -150,22 +143,14 @@ module.exports = (galleryImages, url) => {
   // use for...of statement for handling async functions 
   for (let obj of galleryImages) {
     let caption = obj["caption"] ? obj["caption"] : "";      
-    // let caption = obj["caption"] ? `data-caption="${obj["caption"]}"` : "";      
-    // path and alt for img tag (works with old and new syntax in yaml file)
     let path = obj["path"] ? obj["path"] : obj["img"];
     let alt = obj["alt"] ? obj["alt"] : "";      
-  
-    // galleryMarkup += `<li class="c-masonry__item"><a ${caption} href="${url}lightbox/${path}"><img class="max-w-none w-full" ${alt} src="${url}${path}"/></a></li>`;
-    // galleryMarkup += `<li class="c-masonry__item"><a ${caption} href="${url}lightbox/${images[key]["img"]}"><img class="max-w-none w-full" src="${url}${images[key]["img"]}"/></a></li>`;
       
-    currentPath = './src' + url + 'img/' + path;
+    let currentPath = './src' + url + 'img/' + path;
     
     asyncImages.push(galleryItem(currentPath, alt, caption).then(value=>{        
       return value
     }))          
-    // asyncImages.push(galleryItem(currentPath, alt, "(min-width: 30em) 50vw, 100vw").then(value=>{        
-    //   return value
-    // }))          
   }
   
   return Promise.all(asyncImages).then((results) => {        
@@ -174,67 +159,3 @@ module.exports = (galleryImages, url) => {
     return gallery;
   });
 };
-
-// -------------------------------------
-// no gallery version
-// -------------------------------------
-
-
-// /**
-//  * Takes a YAML array of images and returns image gallery markup
-//  *
-//  * @param {Array} images
-//  * @param {Array} url
-//  * @returns {Array} gallery markup
-//  */
-
-// const Image = require("@11ty/eleventy-img");
-
-// module.exports = (images, url) => {
-
-//   async function galleryShortcode(src, alt, sizes) {
-//     let metadata = await Image(src, {
-//       widths: [465, 930, 1300, 2600],
-//       formats: ["webp", "jpeg"],
-//       outputDir: 'dist/assets/images',
-//       urlPath: '/assets/images',
-//     });
-  
-//     let imageAttributes = {
-//       alt,
-//       sizes,
-//       loading: "lazy",
-//       decoding: "async",
-//     };
-  
-//     // You bet we throw an error on missing alt in `imageAttributes` (alt="" works okay)
-//     return Image.generateHTML(metadata, imageAttributes);
-//   }
-
-//   let asyncImages = [];  
-
-//   // use for...of statement for handling async functions 
-//   for (let obj of images) {
-//     let caption = obj["caption"] ? `data-caption="${obj["caption"]}"` : "";      
-    
-//     // path and alt for img tag
-//     // works with old and new syntax in yaml file
-//     let path = obj["path"] ? obj["path"] : obj["img"];
-//     let alt = obj["alt"] ? obj["alt"] : "";      
-  
-//     // galleryMarkup += `<li class="c-masonry__item"><a ${caption} href="${url}lightbox/${path}"><img class="max-w-none w-full" ${alt} src="${url}${path}"/></a></li>`;
-//     // galleryMarkup += `<li class="c-masonry__item"><a ${caption} href="${url}lightbox/${images[key]["img"]}"><img class="max-w-none w-full" src="${url}${images[key]["img"]}"/></a></li>`;
-      
-//     currentPath = './src' + url + 'img/' + path;
-    
-//     asyncImages.push(galleryShortcode(currentPath, alt, "(min-width: 30em) 50vw, 100vw").then(value=>{        
-//       return value
-//     }))      
-//   }
-  
-//   return Promise.all(asyncImages).then((results) => {        
-//     gallery = results.map(result => `<li class="c-masonry__item">${result}</li>`).join("");
-
-//     return gallery;
-//   });
-// }; 
