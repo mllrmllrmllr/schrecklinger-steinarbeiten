@@ -54,9 +54,9 @@ module.exports = (eleventyConfig) => {
 
   // Passthroughs
   // -----------------------------------------------------
-  eleventyConfig.addPassthroughCopy("./src/assets/img");
+  eleventyConfig.addPassthroughCopy("src/assets/img");
 
-  eleventyConfig.addPassthroughCopy("./src/projekte/**/*.jpg");
+  eleventyConfig.addPassthroughCopy("./src/projekte/**/teaser.jpg");
 
   eleventyConfig.addPassthroughCopy("src/assets/js");
   
@@ -64,7 +64,7 @@ module.exports = (eleventyConfig) => {
 
   eleventyConfig.addPassthroughCopy("src/assets/css/vendor");
 
-  eleventyConfig.addPassthroughCopy("./src/assets/webfonts");
+  eleventyConfig.addPassthroughCopy("src/assets/webfonts");
 
   return {
     htmlTemplateEngine: "njk",
