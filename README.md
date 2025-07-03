@@ -20,7 +20,7 @@ Node Version v16.14.0
 
 - Template: `projekte-landing.njk`
 - Teaser aus `macros/projekt-teaser.njk`
-- Daten für Teaserr aus `projects` collection
+- Daten für Teaser aus `projects` collection
 
 ### Projekt
 
@@ -55,7 +55,7 @@ gallery:
     alt: Historische Aufnahme der Aldgate Pump 
     caption: Caption Aldgate Pump vor der Restauration 
   - path: 4.jpg
-    alt: Restauration Aldgate Pump
+    alt: Restauration Aldgate Pump'
     caption: Caption Aldgate Pump vor der Restauration 
   - path: 5.jpg
     alt: Restauration Aldgate Pump
@@ -70,3 +70,15 @@ gallery:
 Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besonders gefaerderter Areale.
 
 ```
+
+## SEO
+
+### Sitemap
+…
+
+### Strukturierte Daten
+…
+
+### desription und tags
+`desription` aus Frontmatter oder wird automatisiert erstellt.  
+…
