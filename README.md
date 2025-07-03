@@ -77,7 +77,10 @@ Reinigung und Festigung einer Mauer in Sandstein. Neuaufbau und Verfugung besond
 …
 
 ### Strukturierte Daten
-…
+JSON-LD Format  
+Schema.org Typen:
+* WebSite: Für normale Seiten (Homepage, Impressum, etc.)
+* Article: Für Projektseiten mit Bildern und Datum
 
 ### desription und tags
 `desription` aus Frontmatter oder wird automatisiert erstellt.  
