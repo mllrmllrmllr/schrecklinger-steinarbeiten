@@ -4,11 +4,63 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>{{ title | safe }}</title>
+    <meta name="description" content="{{ description | default(settings.defaultDescription) | safe }}" />
+    <meta name="keywords" content="{{ keywords | default(settings.defaultKeywords) | safe }}" />
+    <meta name="author" content="{{ author | default(settings.author) | safe }}" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="{{ ogType | default('website') }}" />
+    <meta property="og:url" content="{{ settings.url }}{{ page.url }}" />
+    <meta property="og:title" content="{{ title | safe }}" />
+    <meta property="og:description" content="{{ description | default(settings.defaultDescription) | safe }}" />
+    <meta property="og:image" content="{{ ogImage | default(settings.defaultOgImage) | safe }}" />
+    <meta property="og:site_name" content="{{ settings.name | safe }}" />
+    <meta property="og:locale" content="de_DE" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="{{ settings.url }}{{ page.url }}" />
+    <meta property="twitter:title" content="{{ title | safe }}" />
+    <meta property="twitter:description" content="{{ description | default(settings.defaultDescription) | safe }}" />
+    <meta property="twitter:image" content="{{ ogImage | default(settings.defaultOgImage) | safe }}" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="{{ settings.url }}{{ page.url }}" />
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "{% if ogType == 'article' %}Article{% else %}WebSite{% endif %}",
+      "name": "{{ title | safe }}",
+      "description": "{{ description | default(settings.defaultDescription) | safe }}",
+      "url": "{{ settings.url }}{{ page.url }}",
+      "author": {
+        "@type": "Person",
+        "name": "{{ settings.author | safe }}"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "{{ settings.name | safe }}",
+        "url": "{{ settings.url }}"
+      }
+      {% if ogType == 'article' and page.url.includes('/projekte/') %},
+      "image": "{{ settings.url }}{{ ogImage | default(settings.defaultOgImage) | safe }}",
+      "datePublished": "{{ page.date | datefmt }}",
+      "dateModified": "{{ page.date | datefmt }}"
+      {% endif %}
+    }
+    </script>
+    
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="/assets/css/style.css?v={% version %}" />
     <link rel="stylesheet" href="/assets/css/vendor/baguetteBox/baguetteBox.min.css" />
     <link rel="stylesheet" href="/assets/css/vendor/swiperjs/swiper-bundle.min.css" />
-    <title>{{ title | safe }}</title>
 
+    <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">

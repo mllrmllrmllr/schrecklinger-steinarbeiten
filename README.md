@@ -1,7 +1,7 @@
 # Schrecklinger Steinarbeiten
 
 HTML/CSS/JS Templates für Schrecklinger Steinarbeiten.
-(Eleventy, Tailwind 3, AlpineJS 3)
+(Eleventy, Tailwind 3)
 
 ## Getting started
 

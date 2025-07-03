@@ -1,4 +1,5 @@
 {
   "layout": "layouts/projekt.njk",
-  "permalink": "/projekte/{{ page.fileSlug |slugify }}/index.html"
+  "ogType": "article",
+  "permalink": "/projekte/{{ page.fileSlug }}/index.html"
 }

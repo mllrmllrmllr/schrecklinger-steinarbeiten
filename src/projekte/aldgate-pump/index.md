@@ -1,5 +1,9 @@
 ---
-title: Aldgate Pump
+title: "Aldgate Pump | Restaurierung | Schrecklinger Steinarbeiten"
+description: "Restaurierung der historischen Aldgate Pump in London. Stabilisierung und Reparatur der Wasserpumpe mit 50 Vierungen und Schutz vor U-Bahn-Vibrationen."
+keywords: "Aldgate Pump, London, Restaurierung, historische Wasserpumpe, Steinmetz London, Denkmalpflege"
+ogType: "article"
+ogImage: "/projekte/aldgate-pump/teaser.jpg"
 displayOrder: 100
 cat:
   - "Restauration"

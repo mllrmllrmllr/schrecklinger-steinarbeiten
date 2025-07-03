@@ -1,5 +1,8 @@
 ---
-title: Impressum
+title: "Impressum | Schrecklinger Steinarbeiten"
+description: "Impressum und rechtliche Informationen von Schrecklinger Steinarbeiten. Kontaktdaten und rechtliche Hinweise."
+keywords: "Impressum, Kontakt, Schrecklinger Steinarbeiten, rechtliche Informationen"
+ogType: "website"
 layout: layouts/default.njk
 ---
 

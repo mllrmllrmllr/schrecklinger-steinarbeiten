@@ -1,5 +1,8 @@
 ---
-title: Datenschutz
+title: "Datenschutz | Schrecklinger Steinarbeiten"
+description: "Datenschutzerklärung von Schrecklinger Steinarbeiten. Informationen zum Umgang mit Ihren personenbezogenen Daten."
+keywords: "Datenschutz, Datenschutzerklärung, Schrecklinger Steinarbeiten, DSGVO"
+ogType: "website"
 layout: layouts/default.njk
 ---
 

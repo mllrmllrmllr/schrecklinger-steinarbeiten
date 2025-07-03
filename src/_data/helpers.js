@@ -21,3 +21,47 @@ exports.getLinkActiveState = function (itemUrl, pageUrl) {
   }
   return response;
 };
+
+// Generate meta description from content
+exports.generateDescription = function(content, maxLength = 160) {
+  if (!content) return '';
+  
+  // Remove HTML tags and extra whitespace
+  const text = content.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+  
+  if (text.length <= maxLength) return text;
+  
+  // Truncate at word boundary
+  const truncated = text.substring(0, maxLength);
+  const lastSpace = truncated.lastIndexOf(' ');
+  
+  return lastSpace > 0 ? truncated.substring(0, lastSpace) + '...' : truncated + '...';
+};
+
+// Generate keywords from categories and title
+exports.generateKeywords = function(categories, title, baseKeywords = []) {
+  const keywords = [...baseKeywords];
+  
+  if (categories && Array.isArray(categories)) {
+    keywords.push(...categories);
+  }
+  
+  if (title) {
+    // Add title words as keywords (excluding common words)
+    const titleWords = title.toLowerCase()
+      .replace(/[^\w\s]/g, '')
+      .split(' ')
+      .filter(word => word.length > 3 && !['und', 'der', 'die', 'das', 'von', 'für', 'mit'].includes(word));
+    keywords.push(...titleWords);
+  }
+  
+  return [...new Set(keywords)].join(', ');
+};
+
+// Generate Open Graph image path
+exports.generateOgImage = function(projectPath) {
+  if (projectPath && projectPath.includes('/projekte/')) {
+    return `${projectPath}/teaser.jpg`;
+  }
+  return '/assets/img/hero/slides-1.jpg';
+};

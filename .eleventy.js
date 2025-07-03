@@ -4,6 +4,7 @@ const sortByDisplayOrder = require("./src/utils/sort-by-display-order.js");
 const createFilterMenu = require("./src/utils/create-filter-menu.js");
 const createGallery = require("./src/utils/create-gallery.js");
 const Image = require("@11ty/eleventy-img");
+const helpers = require("./src/_data/helpers.js");
 
 module.exports = (eleventyConfig) => {
   // Disable automatic use of your .gitignore
@@ -50,6 +51,31 @@ module.exports = (eleventyConfig) => {
   // -----------------------------------------------------
   eleventyConfig.addFilter("datefmt", (contentDate) => {
     return format(contentDate, "LLL do, yyyy");
+  });
+
+  // URL handling filter to fix double slash issue
+  eleventyConfig.addFilter("concatUrl", (baseUrl, path) => {
+    if (!baseUrl) return path;
+    if (!path) return baseUrl;
+    
+    // Remove trailing slash from baseUrl and leading slash from path
+    const cleanBase = baseUrl.replace(/\/$/, '');
+    const cleanPath = path.replace(/^\//, '');
+    
+    return `${cleanBase}/${cleanPath}`;
+  });
+
+  // SEO Filters
+  eleventyConfig.addFilter("generateDescription", (content, maxLength = 160) => {
+    return helpers.generateDescription(content, maxLength);
+  });
+
+  eleventyConfig.addFilter("generateKeywords", (categories, title, baseKeywords = []) => {
+    return helpers.generateKeywords(categories, title, baseKeywords);
+  });
+
+  eleventyConfig.addFilter("generateOgImage", (projectPath) => {
+    return helpers.generateOgImage(projectPath);
   });
 
   // Passthroughs

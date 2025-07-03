@@ -1,5 +1,9 @@
 ---
-title: "Schrecklinger Steinarbeiten | Startseite"
+title: "Schrecklinger Steinarbeiten | Startseite"
+description: "Ihr Steinmetz und Bildhauer aus dem Saarland für Restaurierung und Steinmetzarbeiten in Haus und Garten. Spezialisiert auf Treppen, Fassaden, Bildhauerarbeit und Instandhaltung."
+keywords: "Steinmetz, Bildhauer, Denkmalpflege, Restaurierung, Treppen, Fassaden, Bildhauerarbeit, Instandhaltung, Stein, Kalkstein, Sandstein, Terrazzo, Saarland"
+ogType: "website"
+ogImage: "/assets/img/hero/slides-1.jpg"
 layout: layouts/home.njk
 hero:
   - { title: "Lorem ipsum dolor", img: "/assets/img/heroslider/hero-1.jpg" }
@@ -47,6 +51,7 @@ Denkmalpflege, Restaurierung, künstlerisches Element in Haus und Garten - Stein
 So vielseitig sind auch unsere Leistungen:
 
 <ul class="c-list">
+<li>Terrazzo Sanierung</li>
 <li>Analyse und Dokumentation</li>
 <li>Mauerwerksanierung- und Abdichtung</li>
 <li>Kalkmoertel und Atmungsaktive Putze</li>

@@ -1,3 +1,8 @@
 ---
-name: Your Site
-url: /
+name: "Schrecklinger Steinarbeiten"
+url: "https://schrecklingersteinarbeiten.de"
+author: "Roland Schrecklinger"
+defaultDescription: "Ihr Steinmetz und Bildhauer für Denkmalpflege, Restaurierung und künstlerische Elemente in Haus und Garten. Spezialisiert auf Treppen, Fassaden, Bildhauerarbeit und Instandhaltung."
+defaultKeywords: "Steinmetz, Bildhauer, Denkmalpflege, Restaurierung, Treppen, Fassaden, Bildhauerarbeit, Instandhaltung, Stein, Kalkstein, Sandstein, Terrazzo"
+defaultOgImage: "/assets/img/hero/slides-1.jpg"
+---

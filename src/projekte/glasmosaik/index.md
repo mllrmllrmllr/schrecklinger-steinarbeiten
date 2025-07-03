@@ -1,5 +1,9 @@
 ---
-title: Glasmosaik
+title: "Glasmosaik | Gestaltung | Schrecklinger Steinarbeiten"
+description: "Glasmosaik für Architekten in Trier. Plakette zur Erinnerung an ehemalige Gebäudenutzung mit mehreren tausend Einzelstücken und Basaltlava-Rahmen mit Messinginlay."
+keywords: "Glasmosaik, Trier, Architekt, Plakette, Basaltlava, Messinginlay, Steinmetz"
+ogType: "article"
+ogImage: "/projekte/glasmosaik/teaser.jpg"
 displayOrder: 100
 cat:
   - "Gestaltung"

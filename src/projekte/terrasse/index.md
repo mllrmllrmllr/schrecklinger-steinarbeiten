@@ -1,5 +1,9 @@
 ---
-title: Terrasse
+title: "Terrasse | Kalkstein | Schrecklinger Steinarbeiten"
+description: "Charakteristische Kalkstein-Terrasse in Polygonalform aus Italien. Offene Fugen für Bepflanzung mit Schotter-Untergrund und Pflasterkies-Bett."
+keywords: "Terrasse, Kalkstein, Polygonalform, Italien, Steinmetz, Terrassenbau, Garten"
+ogType: "article"
+ogImage: "/projekte/terrasse/teaser.jpg"
 displayOrder: 100
 cat:
   - "Terrasse"
