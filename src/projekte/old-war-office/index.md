@@ -1,5 +1,5 @@
 ---
-title: "Old War Office | Restaurierung | Schrecklinger Steinarbeiten"
+title: "Old War Office | Restaurierung"
 description: "Restaurierung der historischen Dorischen Kapitelle im Old War Office London. Reparatur von Brüchen und Verfärbungen mit Keim Restauro Lasuren."
 keywords: "Old War Office, London, Restaurierung, Dorische Kapitelle, Portland Stone, Denkmalpflege, Steinmetz"
 ogType: "article"
