@@ -85,3 +85,9 @@ Schema.org Typen:
 ### desription und tags
 `desription` aus Frontmatter oder wird automatisiert erstellt.  
 …
+
+## `image` Shortcode
+### Set `loading` and `fetchpriority`
+_Use optinoal `loading` and `fetchpriority` tags_
+* `{% image "src/path.jpg", "Alt text" %}` will output `<img ... loading="lazy" ...>`
+* `{% image "src/assets/img/hero/2.jpg", "Terrazzotreppe", "eager", "high" %}` will output `<img ... loading="eager" fetchpriority="high" ...>`

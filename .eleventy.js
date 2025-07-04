@@ -5,6 +5,7 @@ const createFilterMenu = require("./src/utils/create-filter-menu.js");
 const createGallery = require("./src/utils/create-gallery.js");
 const Image = require("@11ty/eleventy-img");
 const helpers = require("./src/_data/helpers.js");
+const imageShortcode = require("./src/utils/image-shortcode.js");
 
 module.exports = (eleventyConfig) => {
   // Disable automatic use of your .gitignore
@@ -23,6 +24,9 @@ module.exports = (eleventyConfig) => {
       collapseWhitespace: true,
     });
   });
+
+  // Shortcode for Image Plugin
+  eleventyConfig.addAsyncShortcode("image", imageShortcode);
 
   // Collections
   // -----------------------------------------------------
