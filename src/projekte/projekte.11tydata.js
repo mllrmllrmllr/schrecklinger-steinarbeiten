@@ -36,14 +36,8 @@ module.exports = function() {
         return helpers.generateOgImage(data.page?.url);
       },
       
-      title: function(data) {
-        // If title already includes the site name, use it as is
-        if (data.title && data.title.includes("Schrecklinger Steinarbeiten")) {
-          return data.title;
-        }
-        
-        // Otherwise add the site name
-        return `${data.title} | Schrecklinger Steinarbeiten`;
+      title: function(data) {        
+        return data.title;
       }
     }
   };
