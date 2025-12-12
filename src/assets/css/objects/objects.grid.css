@@ -12,6 +12,7 @@
         "about-heading about-heading"
         "about about"
         "services-heading services-heading"
+        "spread spread"
         "c1 c2"
         "c3 c4"
         "c5 c6"
@@ -38,12 +39,35 @@
         height: 100%;
         max-width: 100%;
       }
+
+      #c1 {
+        grid-area: c1;
+      }
+      #c2 {
+        grid-area: c2;
+      }
+      #c3 {
+        grid-area: c3;    
+      }
+      #c4 {
+        grid-area: c4;    
+      }
+      #c5 {
+        grid-area: c5;  
+      }
+      #c6 {
+        grid-area: c6;  
+      }
+      .c-card--spread {
+        grid-area: spread;
+      }
     }
 
     @media screen(lg) {
       align-items: stretch;
       grid-template-areas:
         "about-heading services-heading services-heading"
+        "about spread spread"
         "about c1 c2"
         "about c3 c4"
         "contact c5 c6";

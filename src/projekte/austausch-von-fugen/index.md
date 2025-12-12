@@ -10,8 +10,8 @@ gallery:
     alt: Austausch von Fugen
   - path: 20201010_152150.jpg
     alt: Austausch von Fugen
-  - path: 20201010_152150.jpg
-    alt: PXL_20221102_102035332.jpg  
+  - path: PXL_20221102_102035332.jpg
+    alt: Austausch von Fugen  
 ---
 
 Ehemaliges Haus des Architekten Kleinjohann in Trier.

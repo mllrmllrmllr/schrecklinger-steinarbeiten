@@ -3,5 +3,90 @@
     ------------------------------ */
 
 .c-button {
-  @apply bg-blue-500 hover:bg-blue-700 focus:outline-none focus:ring-blue-400 rounded-lg py-2 px-4 font-semibold text-white shadow-md focus:ring-2 focus:ring-opacity-75;
-}
+  /* Based on https://piccalil.li/blog/how-i-build-a-button-component/ */
+  /* Configuration */
+  --button-padding: 0.7em 1.2em;
+  --button-gap: 0.5em;
+  --button-bg: #342a21;
+  --button-color: #ffffff;
+  --button-hover-bg: #4b4b4a;
+  --button-hover-color: #ffffff;
+  --button-border-width: 3px;
+  --button-border-style: solid;
+  --button-border-color: black;
+  --button-radius: 0;
+
+  --button-outline-width: 5px;
+  --button-outline-style: dashed;
+  --button-outline-color: red;
+  --button-outline-offset: 0.25em;
+
+
+  /* Layout and spacing */
+  display: inline-flex; /* works best with icons */
+  align-items: center;
+  gap: var(--button-gap);
+  padding: var(--button-padding);
+
+  /* Colours */
+  background: var(--button-bg);
+  color: var(--button-color);
+
+  /* Stroke and radius */
+  /* Break border into individual properties so each part can be configurable */
+  /* Always set a border value because if you use a <button> element, it’ll have the user agent stylesheet version */
+  border-width: var(--button-border-width);
+  border-style: var(--button-border-style);
+  border-color: var(--button-border-color);
+  border-radius: var(--button-radius);
+
+  /* Typography */
+  text-decoration: none;
+  font-weight: var(--button-font-weight, 700);
+  font-size: var(--button-font-size, 1em);
+  letter-spacing: 0.05ch;
+  font-family: sans-serif;
+  /* set line-height because <a> and <button>  usually have different line heights from user agent styles */
+  line-height: 1.1;
+
+  /* Interactive */
+  cursor: pointer;
+
+  svg {
+    height: var(--button-icon-size, 1.2cap);
+    width: auto;
+    flex: none;
+  }
+
+  &:hover {
+    background: var(--button-hover-bg);
+    color: var(--button-hover-color);
+  }
+
+  &:active {
+    transform: scale(99%); /* scale down to simulate a click */
+  }
+
+  /* button first icon: make sure text aligns with baseline, https://blog.kizu.dev/fixing-baselines/ */
+  &::before {
+    content: '\a0'; /* &nbsp; */
+    width: 0;
+    display: inline-block;
+    visibility: hidden;
+    margin-left: calc(-1 * var(--button-gap, 0));
+  }
+
+  &:focus {    
+    /* @mixin focus-keyboard; */
+  }
+  
+  &:focus:not(:focus-visible) {    
+    /* @mixin focus-off; */
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+} 

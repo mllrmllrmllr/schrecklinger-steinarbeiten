@@ -13,8 +13,20 @@
       {{ content | safe }}
     </div>
     <div id="grid-item-services-heading">    
-      <h2 class="uppercase text-xl font-medium leading-none">Leistungen</h2>
+      {# <h2 class="uppercase text-xl font-medium leading-none">Leistungen</h2> #}
     </div>
+    <div class="c-card c-card--spread">
+      <h3 class="c-card__title">Terrazzo</h3>
+      <div class="c-card__content">        
+        {# <ul class="c-list-inline">
+          <li>Überarbeitung</li><li>Reparaturen</li><li>Neuanlage</li>
+        </ul> #}
+        <p class="mt-0 mb-0">Terrazzo ist eine jahrhundertealte Steingusstechnik, deren Ursprünge bis in die Antike zurückreichen. Bei dieser Technik werden mineralische Werkstoffe – meist eine Mischung aus Zement und Gesteinszuschlägen – nach individuellen Entwürfen, Formen und Farbkonzepten fugenlos verarbeitet. Durch diese Zusammensetzung entsteht eine charakteristische Steinstruktur, die Terrazzo nicht nur optisch einzigartig, sondern auch besonders langlebig macht. </p>
+        {# <a class="c-button mt-6" href="/services/terrazzo">Mehr über Terrazzo</a> #}
+      </div>
+      <img class="c-card__image" src="/assets/img/cards/terrazzo1.jpg" alt="Terrazzo">
+    </div>
+    
     {% for item in cards %}   
         {{ teaserCard(item.title, item.img,  item.imgalt, item.list, loop.index) }}
     {% endfor %}

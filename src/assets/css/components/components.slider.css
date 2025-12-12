@@ -53,4 +53,26 @@
       opacity: 1;
     }
   }
+
+  .c-slider--hero {
+    max-width: 90%;
+    .swiper-slide {
+      aspect-ratio: 1400/800;
+      overflow: hidden;
+
+
+      picture {
+
+        height: 100%;
+        width: 100%;
+        display: block;
+        
+        img {
+          object-fit: cover;
+          width: 100%;
+          height: 100%;
+        }
+      }    
+    }
+  }
 }
