@@ -16,8 +16,8 @@
     }
     
     .swiper-slide__text {
-      bottom: 20%;
-      left: 0;
+      bottom: 10%;
+      left: 5%;
       max-width: 50%;
       right: auto;
       top: auto;
@@ -29,23 +29,29 @@
         box-decoration-break: clone;
         color: #fff;
         display: inline;
-        font-size: 2.5rem;
+        /* font-size: 2.5rem; */
+        font-size: 2rem;
         font-weight: 700;
-        line-height: 1.2;
-        padding: 0 1rem;
+        letter-spacing: 0.055em;
+        line-height: 1.;
+        /* line-height: 1; */
+        /* padding: 0 1rem; */
+        padding: 0.4em 0.5em;
         text-transform: uppercase;
 
         @screen sm {
-          font-size: 3rem;
+          /* font-size: 3rem; */
+          font-size: 2.5rem;
         }
 
         @screen md {
-          font-size: 3.5rem;
+          /* font-size: 3.5rem; */
+          font-size: 3rem;
         }
 
         @screen xl {
-          font-size: 5rem;
-          padding: 0 2rem;
+          font-size: 4rem;
+          /* padding: 0 2rem; */
         }
       }
     }
@@ -54,8 +60,7 @@
     }
   }
 
-  .c-slider--hero {
-    max-width: 90%;
+  .c-slider--hero {    
     .swiper-slide {
       aspect-ratio: 1400/800;
       overflow: hidden;

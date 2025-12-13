@@ -62,7 +62,4 @@
   .c-card__content {          
     padding: theme("spacing.12") theme("spacing.12") theme("spacing.12") theme("spacing.12");
   }
-  /* .c-card__title {
-    padding: theme("spacing.24") theme("spacing.4") theme("spacing.4") theme("spacing.24");
-  } */
 }

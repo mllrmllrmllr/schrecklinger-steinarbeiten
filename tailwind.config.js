@@ -30,7 +30,7 @@ module.exports = {
       width: {
         logo: "10rem", // 160
         "logo-medium": "13.75rem", // 220
-        "logo-large": "19.8125rem", // 317
+        "logo-large": "15.8125rem", // 317
       },
       brightness: {
         25: ".25",
