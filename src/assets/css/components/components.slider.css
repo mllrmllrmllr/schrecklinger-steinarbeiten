@@ -16,7 +16,7 @@
     }
     
     .swiper-slide__text {
-      bottom: 10%;
+      bottom: 15%;
       left: 5%;
       max-width: 50%;
       right: auto;
@@ -30,7 +30,7 @@
         color: #fff;
         display: inline;
         /* font-size: 2.5rem; */
-        font-size: 1.5rem;
+        font-size: 1.75rem;
         font-weight: 700;
         letter-spacing: 0.055em;
         line-height: 1.;
@@ -60,24 +60,29 @@
     }
   }
 
-  .c-slider--hero {    
-    .swiper-slide {
-      aspect-ratio: 1400/700;
-      overflow: hidden;
+}
 
+.c-slider--hero {    
+  max-width: min(100%, 1200px);
 
-      picture {
+  .swiper-slide {
+    aspect-ratio: 1400/700;
+    overflow: hidden;
 
-        height: 100%;
+    picture {
+      height: 100%;
+      width: 100%;
+      display: block;
+      
+      img {
+        object-fit: cover;
         width: 100%;
-        display: block;
-        
-        img {
-          object-fit: cover;
-          width: 100%;
-          height: 100%;
-        }
-      }    
-    }
+        height: 100%;
+      }
+    }    
+  }
+
+  @screen xl {
+    margin-block-start: theme("spacing.8");
   }
 }
