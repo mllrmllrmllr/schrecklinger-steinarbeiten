@@ -52,14 +52,12 @@ So vielseitig sind auch unsere Leistungen:
 
 <ul class="c-list">
 <li>Terrazzo Sanierung</li>
-<li>Analyse und Dokumentation</li>
+<li>Treppen setzen und ueberarbeiten</li>
 <li>Mauerwerksanierung- und Abdichtung</li>
 <li>Kalkmoertel und Atmungsaktive Putze</li>
-<li>Schaffung von Oxidationsfreiheit</li>
 <li>Fassaden Restauration</li>
-<li>Treppen setzen und ueberarbeiten</li>
-<li>Staubfreies Arbeiten</li>
 <li>Ersetzen von Fugen in Bad und Kueche</li>
+<li>Analyse und Dokumentation</li>
 </ul>
 
-Feuchtigkeit im Mauerwerk, Risse in der Terrasse, witterungsbedingte Schaeden, abgenutztes Material. Oft ist nicht alles verloren.
+Feuchtigkeit im Mauerwerk, Risse in der Terrasse, witterungsbedingte Schäden, abgenutztes Material. Oft ist nicht alles verloren.

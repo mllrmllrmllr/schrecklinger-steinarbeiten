@@ -1,0 +1,10 @@
+.c-logo {
+  display: inline-block;
+  max-width: 100%;
+
+  img, svg {
+    display: inline-block;
+    height: auto;
+    max-width: 100%;
+  }
+}

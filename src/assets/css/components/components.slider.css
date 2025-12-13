@@ -30,7 +30,7 @@
         color: #fff;
         display: inline;
         /* font-size: 2.5rem; */
-        font-size: 2rem;
+        font-size: 1.5rem;
         font-weight: 700;
         letter-spacing: 0.055em;
         line-height: 1.;
@@ -41,12 +41,12 @@
 
         @screen sm {
           /* font-size: 3rem; */
-          font-size: 2.5rem;
+          font-size: 2rem;
         }
 
         @screen md {
           /* font-size: 3.5rem; */
-          font-size: 3rem;
+          font-size: 2.5rem;
         }
 
         @screen xl {
@@ -62,7 +62,7 @@
 
   .c-slider--hero {    
     .swiper-slide {
-      aspect-ratio: 1400/800;
+      aspect-ratio: 1400/700;
       overflow: hidden;
 
 
