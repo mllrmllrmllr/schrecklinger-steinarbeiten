@@ -63,7 +63,7 @@
 }
 
 .c-slider--hero {    
-  max-width: min(100%, 1200px);
+  max-width: min(calc(100% - 2rem), 1200px);
 
   .swiper-slide {
     aspect-ratio: 1400/700;
