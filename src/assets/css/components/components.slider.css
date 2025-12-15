@@ -36,7 +36,7 @@
         line-height: 1.;
         /* line-height: 1; */
         /* padding: 0 1rem; */
-        padding: 0.4em 0.5em;
+        padding: 0.3em 0.5em;
         text-transform: uppercase;
 
         @screen sm {
@@ -50,7 +50,7 @@
         }
 
         @screen xl {
-          font-size: 4rem;
+          font-size: 3.5rem;
           /* padding: 0 2rem; */
         }
       }
@@ -63,7 +63,7 @@
 }
 
 .c-slider--hero {    
-  max-width: min(calc(100% - 2rem), 1200px);
+  max-width: min(calc(100% - 2rem), 1300px);
 
   .swiper-slide {
     aspect-ratio: 1400/700;

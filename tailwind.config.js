@@ -11,6 +11,8 @@ module.exports = {
       md: "1.3125rem", // 21
       lg: "1.75rem", // 28
       xl: "2.25rem", // 36
+      xl2: "3.25rem", // 48
+      xl3: "3.75rem", // 48
     },
     colors: {
       transparent: "transparent",
@@ -18,6 +20,7 @@ module.exports = {
       white: "#ffffff",
       black: "#000000",
       neutral: "#e1e1e1",
+      "neutral-medium": "rgb(118, 118, 118)",
       "neutral-dark": "rgb(53,53,53)",
     },
     letterSpacing: {
@@ -26,6 +29,8 @@ module.exports = {
     extend: {
       fontWeight: {
         normal: "500",
+        medium: "600",
+        bold: "700",
       },
       fontFamily: { sans: ["Work Sans", "sans-serif"] },
       width: {

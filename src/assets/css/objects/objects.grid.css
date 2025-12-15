@@ -1,81 +1,61 @@
-/*  ------------------------------
+/* ------------------------------
     objects: grid
     ------------------------------ */
 
-@layer utilities {
-  .o-grid {
-    display: grid;
-    gap: theme("spacing.8");
-
-    @media screen(sm) {
-      grid-template-areas:
-        "about-heading about-heading"
-        "about about"
-        "services-heading services-heading"
-        "spread spread"
-        "c1 c2"
-        "c3 c4"
-        "c5 c6"
-        "contact contact";
-      grid-template-columns: 1fr 1fr;
-
-      #grid-item-about-heading {
-        grid-area: about-heading;
-      }
-
-      #grid-item-about {
-        grid-area: about;
-      }
-
-      #grid-item-services-heading {
-        grid-area: services-heading;
-      }
-
-      #grid-item-contact {
-        grid-area: contact;
-      }
-
-      > .c-card {
-        height: 100%;
-        max-width: 100%;
-      }
-
-      #c1 {
-        grid-area: c1;
-      }
-      #c2 {
-        grid-area: c2;
-      }
-      #c3 {
-        grid-area: c3;    
-      }
-      #c4 {
-        grid-area: c4;    
-      }
-      #c5 {
-        grid-area: c5;  
-      }
-      #c6 {
-        grid-area: c6;  
-      }
-      .c-card--spread {
-        grid-area: spread;
+    @layer utilities {
+      .o-grid {
+        display: grid;
+        gap: theme("spacing.8");
+    
+        @media screen(sm) {
+          grid-template-areas:
+            "about-heading about-heading"
+            "about about"
+            "spread spread"
+            "c1 c2"
+            "c3 c4"
+            "c5 c6"
+            "contact contact";
+          grid-template-columns: 1fr 1fr;
+    
+          #grid-item-about-heading {
+            grid-area: about-heading;
+          }
+    
+          #grid-item-about {
+            grid-area: about;
+          }
+          
+          #grid-item-contact {
+            grid-area: contact;
+          }
+          
+          .c-card--spread {
+            grid-area: spread;
+          }
+    
+          > .c-card {
+            height: 100%;
+            max-width: 100%;
+          }
+    
+          /* Card mappings */
+          #c1 { grid-area: c1; }
+          #c2 { grid-area: c2; }
+          #c3 { grid-area: c3; }
+          #c4 { grid-area: c4; }
+          #c5 { grid-area: c5; }
+          #c6 { grid-area: c6; }
+        }
+    
+        @media screen(lg) {
+          grid-template-columns: 1fr 1fr 1fr;       
+          grid-template-areas:
+            "about-heading about about"
+            ". spread spread" 
+            "c1 c2 c3"
+            "c4 c5 c6"
+            "contact contact contact";
+        }
       }
     }
-
-    @media screen(lg) {
-      align-items: stretch;
-      grid-template-areas:
-        "about-heading services-heading services-heading"
-        "about spread spread"
-        "about c1 c2"
-        "about c3 c4"
-        "contact c5 c6";
-      grid-template-columns: 1fr 1fr 1fr;
-
-      /* > .c-card {
-        aspect-ratio: 1;
-      } */
-    }
-  }
-}

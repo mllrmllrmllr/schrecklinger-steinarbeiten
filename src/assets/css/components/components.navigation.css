@@ -32,7 +32,7 @@
 
       a[aria-current="page"],
       a[data-state="active"] {
-        @apply bg-neutral-dark;
+        @apply bg-neutral-medium;
         @apply text-white;
       }
     }
