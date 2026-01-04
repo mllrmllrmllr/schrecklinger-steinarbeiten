@@ -28,19 +28,19 @@ cards:
       title: "Fassaden",
       img: "/assets/img/cards/card-img-3.jpg",
       imgalt: "Fassaden",
-      list: '<ul class="c-list"><li>Vernaehung von Rissen</li><li>Reparaturen an Zement (Promptzement)</li><li>Kalkmoertel (Historisch)</li><li>Atmungsaktive Putze auf Kalkbasis</li></ul>',
+      list: '<ul class="c-list"><li>Vernähung von Rissen</li><li>Reparaturen an Zement (Promptzement)</li><li>Kalkmörtel (Historisch)</li><li>Atmungsaktive Putze auf Kalkbasis</li></ul>',
     }
   - {
       title: "Bildhauerarbeit",
       img: "/assets/img/cards/card-img-4.jpg",
       imgalt: "Bildhauerarbeit",
-      list: '<ul class="c-list"><li>Kopieren von klassichen Motiven</li><li>Reliefs</li><li>Antragearbeiten in Moertel</li></ul>',
+      list: '<ul class="c-list"><li>Kopieren von klassichen Motiven</li><li>Reliefs</li><li>Antragearbeiten in Mörtel</li></ul>',
     }
   - {
       title: "Instandhaltung",
       img: "/assets/img/cards/card-img-6.jpg",
       imgalt: "Instandhaltung",
-      list: '<ul class="c-list"><li>Impraegnierung</li><li>Vertraglich festgelegte Wartung</li></ul>',
+      list: '<ul class="c-list"><li>Imprägnierung</li><li>Vertraglich festgelegte Wartung</li></ul>',
     }
 ---
 
@@ -51,7 +51,7 @@ So vielseitig sind auch unsere Leistungen:</p></div>
   <li>Terrazzoarbeiten: Neuanlage und Sanierung</li>
   <li>Treppen setzen und überarbeiten</li>
   <li>Mauerwerksanierung und Abdichtung</li>
-  <li>Kalkmoertel und Atmungsaktive Putze</li>
+  <li>Kalkmörtel und Atmungsaktive Putze</li>
   <li>Fassaden Restauration</li>
   <li>Ersetzen von Fugen in Bad und Küche</li>
 </ul>
