@@ -1,0 +1,88 @@
+<footer class="bg-neutral-dark text-white">
+  <div class="mx-auto items-start p-8 pt-16 md:flex md:flex-wrap 2xl:container">
+    <a aria-label="Link zur Homepage" class="mb-16 c-logo" href="/">{% include "partials/logo-schrecklinger-light.svg" %}</a>
+    <div id="kontakt" class="items-start md:flex md:flex-wrap md:gap-16">
+      <div class="md:mb-8 flex-1">
+        <h3 class="mb-2 text-lg">Kontakt:</h3>
+        <dl class="mb-8">
+          <div>
+            <dt class="mb-0 inline mr-4">Telefon:</dt>
+            <dd class="leading-none lg:inline">
+              <a aria-label="Link Telefon" href="tel:+4917682174579">+49 176 82174579</a>
+            </dd>
+          </div>
+          <div>
+            <dt class="mb-0 inline mr-4">E-Mail:</dt>
+            <dd class="lg:inline">
+              <a aria-label="Link zur Email Funktion" class="leading-none break-words" href="mailto:info@schrecklingersteinarbeiten.de"
+                >info@schrecklingersteinarbeiten.de</a>
+            </dd>
+          </div>
+          <div>
+            <dt class="mb-0 inline mr-4">Homepage:</dt>
+            <dd class="lg:inline">
+              <a aria-label="Link zur Homepage" class="leading-none break-words" href="https://www.schrecklingersteinarbeiten.de"
+                >https://www.schrecklingersteinarbeiten.de</a
+              >
+            </dd>
+          </div>
+        </dl>
+        <h3 class="mb-2 text-lg">Adresse:</h3>
+        <p class="mb-8">Schrecklinger Steinarbeiten<br/>Gutenbergstr. 12<br/>66763 Dillingen/Saar </p>
+        <h3 class="mb-2 text-lg">Öffnungszeiten:</h3>
+        <ul>
+          <li>Montag - Freitag:</li>
+          <li>08:00 - 12:00</li>
+          <li>13:00 - 17:00 </li>
+        </ul>
+      </div>
+      <div class="md:mb-8 flex-1">     
+        <h3 class="mb-2 text-lg">Sie haben Fragen oder möchten ein Angebot? Wir beraten Sie gerne!</h3>
+        {# <h3 class="mb-2 text-lg">Ihr Steinmetz im Saarland.<br>Sie haben Fragen oder möchten ein Angebot? Wir beraten Sie gerne!</h3> #}
+        {# <div class="mb-8">
+          <p>Wir beraten Sie gerne!</p>
+        </div>  #}
+        {# <h3 class="mb-2 text-lg">Kontakt:</h3>
+        <dl>
+          <div>
+            <dt class="mb-0 inline mr-4">Telefon:</dt>
+            <dd class="leading-none inline">
+              <a href="tel:4917682174579">+49 176 82174579</a>
+            </dd>
+          </div>
+          <div>
+            <dt class="mb-0 inline mr-4">Email:</dt>
+            <dd class="inline">
+              <a class="leading-none" href="mailto:info@schrecklingersteinarbeiten.de"
+                >info@schrecklingersteinarbeiten.de</a
+              >
+            </dd>
+          </div>
+          <div>
+            <dt class="mb-0 inline mr-4">Web:</dt>
+            <dd class="inline">
+              <a class="leading-none" href="https://www.schrecklingersteinarbeiten.de "
+                >https://www.schrecklingersteinarbeiten.de </a
+              >
+            </dd>
+          </div>
+        </dl>
+        <h3 class="mb-2 text-lg">Adresse:</h3>
+        <p>Schrecklinger Steinarbeiten<br/>Gutenbergstr. 12<br/>66763 Dillingen/Saar </p>
+        <h3 class="mb-2 text-lg">Öffnungszeiten:</h3>
+        <ul>
+          <li>Montag - Freitag:</li>
+          <li>08:00 - 12:00</li>
+          <li>13:00 - 17:00 </li>
+        </ul> #}
+      </div>
+      <div class="md:w-full md:flex-shrink-0">
+          <ul class="mb-0 flex flex-wrap md:mt-0 gap-8">
+            <li><a href="/impressum">Impressum</a></li>
+            <li><a href="/datenschutz">Datenschutz</a></li>
+            <li>Copyright {{ helpers.currentYear() }}</li> 
+          </ul>
+      </div>
+    </div>
+  </div>
+</footer>

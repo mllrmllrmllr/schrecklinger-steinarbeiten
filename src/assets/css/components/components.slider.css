@@ -17,42 +17,38 @@
     
     .swiper-slide__text {
       bottom: 15%;
+      bottom: 1em;
       left: 5%;
+      left: 1em;
       max-width: 50%;
       right: auto;
       top: auto;
       position: absolute;
       z-index: 1;
+      font-size: 1.75rem;
+
+      @screen sm {          
+        font-size: 2rem;
+      }
+
+      @screen md {        
+        font-size: 2.5rem;
+      }
+
+      @screen xl {
+        font-size: 3.75rem;        
+      }      
 
       > span {
         background: theme("colors.neutral-dark");
         box-decoration-break: clone;
         color: #fff;
-        display: inline;
-        /* font-size: 2.5rem; */
-        font-size: 1.75rem;
+        display: inline;        
         font-weight: 700;
-        letter-spacing: 0.055em;
-        line-height: 1.;
-        /* line-height: 1; */
-        /* padding: 0 1rem; */
+        letter-spacing: 0.075em;
+        line-height: 1.;        
         padding: 0.3em 0.5em;
         text-transform: uppercase;
-
-        @screen sm {
-          /* font-size: 3rem; */
-          font-size: 2rem;
-        }
-
-        @screen md {
-          /* font-size: 3.5rem; */
-          font-size: 2.5rem;
-        }
-
-        @screen xl {
-          font-size: 3.5rem;
-          /* padding: 0 2rem; */
-        }
       }
     }
     .swiper-pagination-bullet-active {

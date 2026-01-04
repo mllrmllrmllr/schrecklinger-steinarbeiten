@@ -1,14 +1,17 @@
 ---
 title: "Schrecklinger Steinarbeiten | Startseite"
-description: "Ihr Steinmetz und Bildhauer aus dem Saarland für Restaurierung und Steinmetzarbeiten in Haus und Garten. Spezialisiert auf Treppen, Fassaden, Bildhauerarbeit und Instandhaltung."
-keywords: "Steinmetz, Bildhauer, Denkmalpflege, Restaurierung, Treppen, Fassaden, Bildhauerarbeit, Instandhaltung, Stein, Kalkstein, Sandstein, Terrazzo, Saarland"
+description: "Ihr Steinmetz und Bildhauer aus dem Saarland für Steinmetzarbeiten und Sanierung in Haus und Garten. Spezialisiert auf Terrazzo, Treppen, Fassaden, Bildhauerarbeit, Sanierung und Instandhaltung."
+keywords: "Steinmetz, Bildhauer, Restaurierung, Treppen, Fassaden, Bildhauerarbeit, Instandhaltung, Stein, Kalkstein, Sandstein, Terrazzo, Saarland"
 ogType: "website"
 ogImage: "/assets/img/hero/slides-1.jpg"
 layout: layouts/home.njk
-hero:
-  - { title: "Lorem ipsum dolor", img: "/assets/img/heroslider/hero-1.jpg" }
-  - { title: "Dolor sit amet", img: "/assets/img/heroslider/hero-2.jpg" }
 cards:
+  - {
+      title: "Terrazzo",
+      img: "/assets/img/cards/terrazzo1.jpg",
+      imgalt: "Terrazzo",
+      list: '<ul class="c-list"><li>Neuanlage</li><li>Überarbeitung</li><li>Reparaturen</li></ul><a class="c-button mt-6" href="/terrazzo">mehr erfahren</a>',
+    }
   - {
       title: "Treppen",
       img: "/assets/img/cards/card-img-1.jpg",
@@ -34,12 +37,6 @@ cards:
       list: '<ul class="c-list"><li>Kopieren von klassichen Motiven</li><li>Reliefs</li><li>Antragearbeiten in Moertel</li></ul>',
     }
   - {
-      title: "Analyse",
-      img: "/assets/img/cards/card-img-5.jpg",
-      imgalt: "Analyse",
-      list: '<ul class="c-list"><li>Feuchtegehalte</li><li>Feuchteverteilung</li><li>Trockenlegung</li><li>Schaedigungsvorgaenge beobachten</li></ul>',
-    }
-  - {
       title: "Instandhaltung",
       img: "/assets/img/cards/card-img-6.jpg",
       imgalt: "Instandhaltung",
@@ -47,17 +44,14 @@ cards:
     }
 ---
 
-Denkmalpflege, Restaurierung, künstlerisches Element in Haus und Garten - Stein ist ein Material mit vielen Facetten.  
-So vielseitig sind auch unsere Leistungen:
+<div class="text-xl font-bold leading-10"><p>Ob im Haus oder im Garten – Stein ist ein Material mit vielen Facetten.<br>
+So vielseitig sind auch unsere Leistungen:</p></div>
 
-<ul class="c-list">
-<li>Terrazzo Sanierung</li>
-<li>Treppen setzen und ueberarbeiten</li>
-<li>Mauerwerksanierung- und Abdichtung</li>
-<li>Kalkmoertel und Atmungsaktive Putze</li>
-<li>Fassaden Restauration</li>
-<li>Ersetzen von Fugen in Bad und Kueche</li>
-<li>Analyse und Dokumentation</li>
+<ul class="c-list mt-8">
+  <li>Terrazzoarbeiten: Neuanlage und Sanierung</li>
+  <li>Treppen setzen und überarbeiten</li>
+  <li>Mauerwerksanierung und Abdichtung</li>
+  <li>Kalkmoertel und Atmungsaktive Putze</li>
+  <li>Fassaden Restauration</li>
+  <li>Ersetzen von Fugen in Bad und Küche</li>
 </ul>
-
-Feuchtigkeit im Mauerwerk, Risse in der Terrasse, witterungsbedingte Schäden, abgenutztes Material. Oft ist nicht alles verloren.
