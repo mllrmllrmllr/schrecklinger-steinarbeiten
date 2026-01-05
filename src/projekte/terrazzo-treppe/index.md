@@ -29,4 +29,4 @@ gallery:
     alt: Terrazzo Treppe
 ---
 
-Ihre Terrazzo-Treppe in einem neuen frischem Aussehen. Die meisten Treppen haben genügend Substanz um den Originalzustand herzustellen. Rissbildung und Mikroloecher sollten verfüllt werden. Auch wird die Reinigung vereinfacht und Sie erhalten von uns Pflegetipps für eine langfristige Erhaltung.
+Ihre Terrazzo-Treppe in einem neuen frischem Aussehen. Die meisten Treppen haben genügend Substanz, um den Originalzustand wieder herzustellen. Rissbildung und Mikrolöcher werden verfüllt. Auch wird die Reinigung vereinfacht und Sie erhalten von uns Pflegetipps für eine langfristige Erhaltung.
