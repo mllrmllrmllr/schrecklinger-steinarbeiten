@@ -33,7 +33,7 @@ cards:
   - {
       title: "Bildhauerarbeit",
       img: "/assets/img/cards/card-img-4.jpg",
-      imgalt: "Bildhauerarbeit",
+      imgalt: "Bildhauerarbeiten",
       list: '<ul class="c-list"><li>Kopieren von klassichen Motiven</li><li>Reliefs</li><li>Antragearbeiten in Mörtel</li></ul>',
     }
   - {
