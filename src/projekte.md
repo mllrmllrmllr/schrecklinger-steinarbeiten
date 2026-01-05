@@ -1,5 +1,6 @@
 ---
 title: "Projekte | Schrecklinger Steinarbeiten"
+page-heading: "Projekte"
 description: "Entdecken Sie unsere Projekte in Denkmalpflege und Restaurierung. Von historischen Gebäuden in London bis zu modernen Steinmetzarbeiten - sehen Sie unsere Arbeit in der Praxis."
 keywords: "Projekte, Denkmalpflege, Restaurierung, Steinmetzarbeiten, London, historische Gebäude, Steinmetz Projekte"
 ogType: "website"

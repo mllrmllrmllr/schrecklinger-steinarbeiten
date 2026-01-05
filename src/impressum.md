@@ -1,5 +1,6 @@
 ---
 title: "Impressum | Schrecklinger Steinarbeiten"
+page-heading: "Impressum" 
 description: "Impressum und rechtliche Informationen von Schrecklinger Steinarbeiten. Kontaktdaten und rechtliche Hinweise."
 keywords: "Impressum, Kontakt, Schrecklinger Steinarbeiten, rechtliche Informationen"
 ogType: "website"
