@@ -1,5 +1,8 @@
 {% extends "layouts/base.njk" %}
 {% from 'macros/projekt-teaser.njk' import projectTeaser %}
+{% block hero %}
+{% include "partials/hero-terrazzo.njk" %}  
+{% endblock %}
 {% block content %} 
   <article>  
     <div class="grid md:grid-cols-4 lg:grid-cols-6 md:gap-8">
@@ -12,7 +15,7 @@
       <div class="flex flex-wrap mb-8"><span class="leading-none uppercase mr-4 font-bold bg-white text-black p-2">Filter:</span>{% filterMenu collections.projects %}</div>         
       <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-8">
       {% for item in collections.projects %}
-      {{ projectTeaser(item.data.title, item.url, item.data.cat | join(" ") | lower ) }}      
+      {{ projectTeaser(item.data.title, item.url, item.data.cat | join(" ") | lower ) }}      
       {% endfor %}
       </div>   
     </section>
@@ -61,4 +64,8 @@
       })
     }
   </script>
+        {{ content | safe }}  
+      </div>
+    </div>    
+  </article>
 {% endblock %}

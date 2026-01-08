@@ -4,8 +4,8 @@ module.exports = {
     fontSize: {
       // base: ["1.125rem", { lineHeight: "1.5" }],
       // rg: "1.125rem", // 19
-      xs: "0.8421052632rem", // 16
-      sm: "0.875rem", // 14
+      xs: "0.875rem", // 14
+      sm: "1rem", // 16
       base: ["1.1875rem", { lineHeight: "1.5" }],
       rg: "1.1875rem", // 19
       md: "1.3125rem", // 21

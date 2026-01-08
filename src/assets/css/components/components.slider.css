@@ -77,8 +77,12 @@
       }
     }    
   }
-
+  
   @screen xl {
-    margin-block-start: theme("spacing.8");
+    margin-block-start: theme("spacing.8");    
+  }
+  
+  @screen 2xl {    
+    max-width: none;
   }
 }

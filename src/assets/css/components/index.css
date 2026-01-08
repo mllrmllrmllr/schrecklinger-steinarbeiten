@@ -4,9 +4,12 @@
 
 @import "./components.button";
 @import "./components.card";
+@import "./components.hero";
+@import "./components.img-row";
 @import "./components.list";
 @import "./components.logo";
 @import "./components.masonry";
 @import "./components.navigation";
 @import "./components.reel";
 @import "./components.slider";
+@import "./components.split-teaser";
